@@ -517,7 +517,7 @@ def home():
         <span class="line"><span>The Bay Area’s premier</span></span>
         <span class="line"><span><em>Sports enrichment program.</em></span></span>
       </h1>
-      <p class="hero__subtitle fade-up d1">On and Off your school campus.</p>
+      <p class="hero__subtitle fade-up d1">On and off your campus.</p>
       <p class="lede fade-up d1">Professional school sports programs and private group training for Bay Area families. Our experienced coaches bring high-quality instruction, skill development, and character-building to a wide range of sports.</p>
       <div class="btn-row hero-program-links fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
