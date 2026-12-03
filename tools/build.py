@@ -1175,7 +1175,7 @@ def athletic_performance():
     page = "academy/athletic-performance"
     highlights = ["Speed and acceleration training", "Agility and footwork development", "Strength and conditioning", "Running mechanics and endurance", "Balance, coordination, and injury-prevention fundamentals", "Athletic confidence and discipline"]
     highlight_html = "".join(f'<li><span class="ap-number">0{i + 1}</span><h3>{text}</h3>{icon("check")}</li>' for i, text in enumerate(highlights))
-    facts = [("Ages", "5–14 years old"), ("Frequency", "Once per week"), ("Session", "75 minutes"), ("Season", "10 weeks"), ("Location", "Menlo Park / Palo Alto area"), ("Schedule", "Saturdays · Time to be announced"), ("Head Coach", "Coach Bryce")]
+    facts = [("Ages", "5–14 years old"), ("Frequency", "Once per week"), ("Session", "75 minutes"), ("Season", "10 weeks"), ("Location", "Angell Field · 295 Galvez Street, Stanford, CA 94305"), ("Schedule", "Saturdays · 4:30–5:45 PM"), ("Head Coach", "Coach Bryce")]
     fact_html = "".join(f'<div><dt>{label}</dt><dd>{value}</dd></div>' for label, value in facts)
     body = f'''<main id="main" class="ap-page">
 <section class="ap-hero" aria-labelledby="ap-title">
@@ -1222,7 +1222,7 @@ def athletic_performance():
 
 
 <section class="section ap-registration" id="registration" aria-labelledby="ap-registration-title">
-  <div class="container"><span class="eyebrow">Your next step starts here</span><h2 id="ap-registration-title" class="display h-lg">Registration<br><span>Coming Soon</span></h2><p>We’re getting ready for our first season. Registration details, exact location, pricing, and start date will be announced here.</p><p class="ap-registration__schedule">Saturdays · Ages 5–14 · Menlo Park / Palo Alto area</p><span class="ap-registration__badge">Registration is not open yet</span></div>
+  <div class="container"><span class="eyebrow">Your next step starts here</span><h2 id="ap-registration-title" class="display h-lg">Registration<br><span>Coming Soon</span></h2><p>We’re getting ready for our first season. Registration details, pricing, and start date will be announced here.</p><p class="ap-registration__schedule">Saturdays · 4:30–5:45 PM<br>Angell Field · 295 Galvez Street, Stanford, CA 94305</p><span class="ap-registration__badge">Registration is not open yet</span></div>
 </section>
 <section class="section" aria-labelledby="ap-foundation">
   <div class="container ap-intro">
@@ -1235,7 +1235,7 @@ def athletic_performance():
   </div>
 </section>
 </main>'''
-    write("academy/athletic-performance/index.html", head("Athletic Development | Stanford Park Sports", "Speed, strength, agility and conditioning for athletes ages 5–14. A 10-week youth development program led by Coach Bryce in the Menlo Park / Palo Alto area.", page) + header(page) + body + footer())
+    write("academy/athletic-performance/index.html", head("Athletic Development | Stanford Park Sports", "Speed, strength, agility and conditioning for athletes ages 5–14. A 10-week youth development program led by Coach Bryce in the Angell Field · 295 Galvez Street, Stanford, CA 94305.", page) + header(page) + body + footer())
 
 
 def academy_basketball():
