@@ -1808,3 +1808,10 @@ section[aria-label="Ways to get involved"] + section[aria-labelledby="donate-tit
 .academy-welcome h2 { font-size: clamp(3rem,5.3vw,5.6rem); line-height: 1.08; font-style: italic; margin: 25px 0; }
 .academy-welcome h2 span { color: var(--maroon); }
 @media(max-width:960px) { .academy-pick-intro { padding-top: 110px; } .academy-choices .home-academy__grid { gap: 22px; } .academy-choices .home-academy__card > img { aspect-ratio: 2.8; } }
+
+.academy-weekly-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.academy-choices .academy-day { color: var(--maroon); font-size: 1.15rem; font-weight: 800; background: #f6e8e5; border-radius: 8px; padding: 10px 14px; width: 100%; margin: 0; }
+.academy-weekly-grid .home-academy__copy { padding: 22px; }
+.academy-weekly-grid h3 { font-size: 1.55rem; }
+.academy-weekly-grid .btn { padding-inline: 12px; font-size: .85rem; }
+@media(max-width:960px) { .academy-weekly-grid { grid-template-columns: 1fr; } }
