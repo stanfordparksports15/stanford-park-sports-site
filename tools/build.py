@@ -840,7 +840,7 @@ def programs():
     <div class="section-head section-head--split reveal">
       <div style="display:grid;gap:18px">
         <span class="eyebrow">Programs</span>
-        <h1 id="programs-title" class="display h-lg">Current <span class="outline">programs</span></h1>
+        <h1 id="programs-title" class="display h-lg">On-Campus <span class="outline">Programs</span></h1>
       </div>
       <p class="lede">Find your child’s school, pick a sport and tap Register to save your spot.</p>
     </div>
@@ -854,7 +854,7 @@ def programs():
 {donate_band()}
 </main>
 '''
-    write("programs.html", head("Current Programs | Stanford Park Youth Sports",
+    write("programs.html", head("On-Campus Programs | Stanford Park Youth Sports",
                                 "Find your school's Stanford Park Sports program: soccer, basketball and run club schedules, pricing and online registration.",
                                 "programs.html") + header("programs.html") + body + footer())
 
