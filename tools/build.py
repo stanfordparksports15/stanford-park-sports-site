@@ -1146,8 +1146,6 @@ def contact():
     <div class="info-cards" data-stagger="0.1">
       <a class="info-card reveal" href="mailto:{EMAIL}"><span class="ic">{icon("mail")}</span><span><small>Email</small><strong>{EMAIL}</strong></span></a>
       <a class="info-card reveal" href="tel:{PHONE_TEL}"><span class="ic">{icon("phone")}</span><span><small>Phone</small><strong>{PHONE_DISPLAY}</strong></span></a>
-      <a class="info-card reveal" href="programs.html"><span class="ic">{icon("calendar")}</span><span><small>Parents</small><strong>Looking to register? See current programs</strong></span></a>
-      <a class="info-card reveal" href="schools.html"><span class="ic">{icon("school")}</span><span><small>Schools</small><strong>Learn how partnering works</strong></span></a>
     </div>
   </div>
 </section>
