@@ -1831,3 +1831,5 @@ section[aria-label="Ways to get involved"] + section[aria-labelledby="donate-tit
 .hero-program-links > .btn { width: min(100%, 410px); justify-content: space-between; }
 .hero-program-links > .btn:first-child { grid-column: auto; }
 @media(max-width:960px) { .hero-program-links { justify-items: stretch; } .hero-program-links > .btn { width: 100%; } }
+
+.hero__title--premier { transform: none; font-style: italic; padding-left: 0; text-align: left; }
