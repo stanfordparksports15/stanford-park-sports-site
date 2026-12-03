@@ -1100,7 +1100,7 @@ def contact():
     body = f'''<main id="main">
 {page_hero("Contact", [("Let’s", False), ("talk", True)],
             "Want to start a sports program at your school, join our off-campus training, or learn more about our foundation? For these questions—or anything else related to Stanford Park Sports—please ask. We’d love to hear from you.",
-            "4996", "Smiling Stanford Park Sports coach on the school field", mphoto="gym", msmall=True)}
+            "giving-banner", "Stanford Park Sports athletes and coaches together with their banner on an outdoor court", mphoto="giving-banner", msmall=True)}
 
 <section class="section" style="padding-top:clamp(24px,4vw,48px)" aria-labelledby="form-title">
   <div class="container contact-grid">
