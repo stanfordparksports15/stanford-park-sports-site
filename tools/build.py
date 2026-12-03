@@ -238,7 +238,7 @@ def head(title, desc, page):
 def header(page):
     links = "".join(f'<a href="{h}"{CUR if h == page else ""}>{t}</a>' for h, t in NAV)
     mlinks = "".join(f'<li><a class="m-link" href="{h}"{CUR if h == page else ""}>{t}</a></li>' for h, t in [("index.html", "Home")] + NAV)
-    program_options = '<a href="/programs.html">On-Campus Programs</a><a href="/sps-academy">Off-Campus Programs</a>'
+    program_options = '<a href="/programs.html">On-Campus Programs</a><a href="/sps-academy.html">Off-Campus Programs</a>'
     links = links.replace('<a href="programs.html"' + (CUR if page == "programs.html" else "") + '>Programs</a>', '<details class="academy-nav"><summary>Programs <span aria-hidden="true">⌄</span></summary><div class="academy-dropdown">' + program_options + '</div></details>')
     mlinks = mlinks.replace('<li><a class="m-link" href="programs.html"' + (CUR if page == "programs.html" else "") + '>Programs</a></li>', '<li><details class="academy-mobile"><summary>Programs <span aria-hidden="true">⌄</span></summary><div class="academy-mobile__links">' + program_options + '</div></details></li>')
     links += '<a href="/sps-academy"' + (CUR if page == "sps-academy.html" else "") + '>SPS Academy</a>'
