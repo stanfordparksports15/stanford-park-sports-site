@@ -637,7 +637,7 @@ def home():
     <div class="home-academy__grid">
       <article class="home-academy__card">
         {img("i5196", "Young basketball players training with Stanford Park Sports", sizes="(max-width: 960px) 100vw, 50vw")}
-        <div class="home-academy__copy"><span class="eyebrow">Basketball academy</span><h3 class="display h-sm">SPS Academy</h3><p>Take the next step in basketball with focused skill development and coaching that builds confidence on the court.</p><a class="btn" href="https://spsacademy.org" target="_blank" rel="noopener noreferrer">Explore SPS Basketball {icon("external")}<span class="sr-only">(opens in a new tab)</span></a></div>
+        <div class="home-academy__copy"><span class="eyebrow">SPS Academy · Basketball</span><h3 class="display h-sm">Basketball</h3><p>Take the next step in basketball with focused skill development and coaching that builds confidence on the court.</p><a class="btn" href="/academy/basketball">Explore basketball</a></div>
       </article>
       <article class="home-academy__card">
         {img("performanceclub-hero", "Coach demonstrating a training exercise to young SPS athletes", sizes="(max-width: 960px) 100vw, 50vw")}
@@ -1237,12 +1237,17 @@ def athletic_performance():
     write("academy/athletic-performance/index.html", head("SPS Performance Club | Stanford Park Sports", "Speed, strength, agility and conditioning for athletes ages 5–14. A 10-week youth development program led by Coach Bryce in the Menlo Park / Palo Alto area.", page) + header(page) + body + footer())
 
 
+def academy_basketball():
+    page = "academy/basketball"
+    body = f'''<main id="main" class="academy-hub"><section class="academy-welcome"><div class="container academy-welcome__grid"><div><span class="eyebrow">SPS Academy · Boys &amp; girls · TK–8th grade</span><h1 class="display">Basketball.<br><span>Build your game.</span></h1><p class="lede">Strong fundamentals. More confidence. A love of the game.</p><p>Friendly, professional coaching for beginners and advanced players. Learn and refine dribbling, passing, shooting, footwork, and game understanding through purposeful practice and fun game play.</p><p>We help players build confidence, work together, and learn to compete with effort and sportsmanship. Open to families from every school.</p><a class="btn" href="#basketball-details">Program information</a></div><figure class="academy-collage__main">{img("i5196", "Young basketball players smiling with their coach", eager=True)}</figure></div></section><section class="section" id="basketball-details"><div class="container"><span class="eyebrow">Let’s get ready to play</span><h2 class="display h-lg">Registration<br><span class="outline">coming soon.</span></h2><p class="lede">Schedules, locations, pricing, and registration details will be announced here.</p><p>Have a question about finding the right training for your child?</p><div class="btn-row"><a class="btn" href="/contact.html?role=Parent">Ask about basketball</a><a class="btn btn--ghost" href="/sps-academy">All Academy programs</a></div></div></section></main>'''
+    write("academy/basketball/index.html", head("Basketball | SPS Academy", "Friendly basketball training for boys and girls in TK–8th grade. Build fundamentals and confidence with professional coaching.", page) + header(page) + body + footer())
+
 def sps_academy():
     page = "sps-academy.html"
     body = f'''<main id="main" class="academy-hub">
 <section class="academy-pick-intro container"><span class="eyebrow">SPS Academy · Boys &amp; girls · TK–8th grade</span><h1 class="display">Find your sport.<br><span class="outline">Love your progress.</span></h1><p class="lede">Friendly training. Strong fundamentals. More confidence.</p><p>Open to every school and every starting point—from beginners to advanced players. What would your child love to play?</p></section>
 <section class="section home-academy academy-choices" id="academy-programs"><div class="container"><div class="home-academy__grid">
-<article class="home-academy__card">{img("giving-academy", "SPS basketball players and coaches together")}<div class="home-academy__copy"><span class="eyebrow">Learn. Play. Build confidence.</span><h3 class="display h-sm">Basketball</h3><p>Dribble, shoot, pass, and enjoy the game. Build fundamentals, make friends, and learn to compete with confidence.</p><a class="btn" href="https://spsacademy.org" target="_blank" rel="noopener noreferrer">Explore basketball<span class="sr-only"> (opens in a new tab)</span></a></div></article>
+<article class="home-academy__card">{img("giving-academy", "SPS basketball players and coaches together")}<div class="home-academy__copy"><span class="eyebrow">Learn. Play. Build confidence.</span><h3 class="display h-sm">Basketball</h3><p>Dribble, shoot, pass, and enjoy the game. Build fundamentals, make friends, and learn to compete with confidence.</p><a class="btn" href="/academy/basketball">Explore basketball</a></div></article>
 <article class="home-academy__card">{img("performanceclub-hero", "Coach demonstrating an athletic training exercise to young athletes")}<div class="home-academy__copy"><span class="eyebrow">Move. Grow. Feel stronger.</span><h3 class="display h-sm">Athletics</h3><p>Fun, age-appropriate strength and conditioning. Build speed, agility, balance, and confidence for every sport.</p><p>For boys and girls in TK–8th grade. Registration coming soon.</p><a class="btn" href="/academy/athletic-performance">Explore athletics</a></div></article>
 </div></div></section>
 <div class="pt-ribbon"><span>Boys &amp; girls · TK–8th grade</span><span>Beginners to advanced</span><span>Professional coaching</span></div>
@@ -1310,12 +1315,13 @@ def help_more_kids_play():
 
 # ---------------------------------------------------------------- launch files
 def launch_files():
-    pages = ["", "about.html", "programs.html", "schools.html", "get-involved.html", "donate.html", "contact.html", "academy/athletic-performance", "help-more-kids-play", "private-group-training", "sps-academy"]
+    pages = ["", "about.html", "programs.html", "schools.html", "get-involved.html", "donate.html", "contact.html", "academy/athletic-performance", "help-more-kids-play", "private-group-training", "sps-academy", "academy/basketball"]
     redirects = f"""# Old Wix addresses (.org Foundation site + .com site) -> new pages (301 keeps Google rankings)
 /academy/athletic-performance /academy/athletic-performance/index.html 200
 /help-more-kids-play /help-more-kids-play.html 200
 /private-group-training /private-group-training.html 200
 /sps-academy /sps-academy.html 200
+/academy/basketball /academy/basketball/index.html 200
 /about-us            /about.html          301
 /coach               /get-involved.html#coach       301
 /copy-of-coach       /get-involved.html#volunteer   301
@@ -1348,5 +1354,5 @@ Sitemap: {SITE_URL}/sitemap.xml
 
 if __name__ == "__main__":
     favicon()
-    home(); about(); programs(); schools(); donate(); get_involved(); contact(); athletic_performance(); help_more_kids_play(); private_group_training(); sps_academy()
+    home(); about(); programs(); schools(); donate(); get_involved(); contact(); athletic_performance(); help_more_kids_play(); private_group_training(); sps_academy(); academy_basketball()
     launch_files()
