@@ -223,7 +223,7 @@ def head(title, desc, page):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v={"20261203premier" if page in ("index.html", "private-group-training.html") else ("20261121payment" if page == "help-more-kids-play.html" else "20261109")}">
+<link rel="stylesheet" href="assets/css/styles.css?v={"20261203academy" if page in ("index.html", "private-group-training.html", "sps-academy.html") else ("20261121payment" if page == "help-more-kids-play.html" else "20261109")}">
 </head>
 <body data-page="{page}">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -520,11 +520,11 @@ def home():
       </h1>
       <p class="hero__subtitle fade-up d1">On and Off your school campus.</p>
       <p class="lede fade-up d1">Professional school sports programs and private group training for Bay Area families. Our experienced coaches bring high-quality instruction, skill development, and character-building to a wide range of sports.</p>
-      <div class="btn-row fade-up d2">
+      <div class="btn-row hero-program-links fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
-        <a class="btn btn--ghost" href="programs.html">Current programs {ARROW}</a>
+        <a class="btn btn--ghost" href="programs.html">School Programs {ARROW}</a>
+        <a class="btn btn--ghost" href="sps-academy.html">Off-Campus Programs</a>
       </div>
-      <div class="hero-private fade-up d2"><a class="btn btn--ghost" href="private-group-training.html">Private group training</a></div>
     </div>
 
     <div class="collage" aria-label="Photos from our programs">
@@ -1238,6 +1238,19 @@ def athletic_performance():
     write("academy/athletic-performance/index.html", head("SPS Performance Club | Stanford Park Sports", "Speed, strength, agility and conditioning for athletes ages 5–14. A 10-week youth development program led by Coach Bryce in the Menlo Park / Palo Alto area.", page) + header(page) + body + footer())
 
 
+def sps_academy():
+    page = "sps-academy.html"
+    body = f'''<main id="main" class="academy-hub">
+<section class="section"><div class="container pt-split"><div><span class="eyebrow">Off-campus programs · Open to everyone</span><h1 class="display h-xl">SPS<br><span class="outline">Academy.</span></h1><p class="lede">Build your fundamentals.<br>Find your next level.</p><p>Our programs are open to everyone—from beginners learning the basics to advanced players refining their skills. You don’t need to attend a partner school to join.</p><p>With professional coaching, purposeful practice, and a positive environment, we help young athletes develop strong fundamentals, confidence, and a love of sport.</p><a class="btn" href="#academy-programs">Explore our programs</a></div><figure>{img("i5196", "Young athletes training with Stanford Park Sports basketball coaches", eager=True)}</figure></div></section>
+<div class="pt-ribbon"><span>All schools welcome</span><span>Beginners to advanced</span><span>Professional coaching</span></div>
+<section class="section home-academy" id="academy-programs"><div class="container"><div class="section-head"><span class="eyebrow">Find your program</span><h2 class="display h-lg">Start here.<br><span class="outline">Keep growing.</span></h2><p class="lede">Basketball and athletic development for young athletes ready to learn, improve, and have fun.</p></div><div class="home-academy__grid">
+<article class="home-academy__card">{img("giving-academy", "SPS basketball players and coaches together")}<div class="home-academy__copy"><span class="eyebrow">Skill development · Game fundamentals</span><h3 class="display h-sm">SPS Basketball</h3><p>Build ball handling, shooting, passing, footwork, and game understanding. Professional coaching helps beginners develop a strong foundation and experienced players sharpen their skills.</p><a class="btn" href="https://spsacademy.org" target="_blank" rel="noopener noreferrer">Explore basketball<span class="sr-only"> (opens in a new tab)</span></a></div></article>
+<article class="home-academy__card">{img("performanceclub-hero", "Coach demonstrating an athletic training exercise to young athletes")}<div class="home-academy__copy"><span class="eyebrow">Strength &amp; conditioning · Athletics</span><h3 class="display h-sm">SPS Performance Club</h3><p>Build speed, strength, agility, coordination, and endurance with age-appropriate training. Develop the movement fundamentals that support every sport, whether you’re just starting or working toward your next level.</p><p>For ages 5–14. Registration coming soon.</p><a class="btn" href="/academy/athletic-performance">Explore athletic development</a></div></article>
+</div></div></section>
+<section class="section pt-finish"><div class="container"><span class="eyebrow">Your next step starts here</span><h2 class="display h-lg">Not sure where<br>to <span>start?</span></h2><p>Tell us your athlete’s age, experience, and goals. We’ll help you find the right program.</p><a class="btn btn--cream" href="contact.html?role=Parent">Ask about a program</a></div></section>
+</main>'''
+    write(page, head("SPS Academy | Programs Open to Everyone", "Basketball and athletic development programs for beginners and advanced players. Professional coaching open to families from every school.", page) + header(page) + body + footer())
+
 def private_group_training():
     page = "private-group-training.html"
     sport_cards = "".join(f'<article>{icon(key)}<h3>{"Running club" if key == "run" else name}</h3><p>{description}</p></article>' for key,name,description in SPORTS if key != "football")
@@ -1295,11 +1308,12 @@ def help_more_kids_play():
 
 # ---------------------------------------------------------------- launch files
 def launch_files():
-    pages = ["", "about.html", "programs.html", "schools.html", "get-involved.html", "donate.html", "contact.html", "academy/athletic-performance", "help-more-kids-play", "private-group-training"]
+    pages = ["", "about.html", "programs.html", "schools.html", "get-involved.html", "donate.html", "contact.html", "academy/athletic-performance", "help-more-kids-play", "private-group-training", "sps-academy"]
     redirects = f"""# Old Wix addresses (.org Foundation site + .com site) -> new pages (301 keeps Google rankings)
 /academy/athletic-performance /academy/athletic-performance/index.html 200
 /help-more-kids-play /help-more-kids-play.html 200
 /private-group-training /private-group-training.html 200
+/sps-academy /sps-academy.html 200
 /about-us            /about.html          301
 /coach               /get-involved.html#coach       301
 /copy-of-coach       /get-involved.html#volunteer   301
@@ -1332,5 +1346,5 @@ Sitemap: {SITE_URL}/sitemap.xml
 
 if __name__ == "__main__":
     favicon()
-    home(); about(); programs(); schools(); donate(); get_involved(); contact(); athletic_performance(); help_more_kids_play(); private_group_training()
+    home(); about(); programs(); schools(); donate(); get_involved(); contact(); athletic_performance(); help_more_kids_play(); private_group_training(); sps_academy()
     launch_files()
