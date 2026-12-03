@@ -1191,7 +1191,7 @@ def athletic_performance():
       <div class="ap-hero__tags"><span>Ages 5–14</span><span>75 minutes</span><span>10 weeks</span></div>
     </div>
     <figure class="ap-hero__media">
-      {img("performanceclub-hero", "Coach demonstrating a lunge to young SPS athletes during indoor training", eager=True)}
+      {img("performance-main-7231", "Coach Bryce demonstrating a lunge to young athletes in the gym", eager=True)}
       <figcaption>Move with purpose. Play with confidence.</figcaption>
     </figure>
   </div>
