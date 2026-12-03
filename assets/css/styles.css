@@ -1793,3 +1793,18 @@ section[aria-label="Ways to get involved"] + section[aria-labelledby="donate-tit
  .academy-welcome__seal { right: 0; bottom: 20px; font-size: .9rem; padding: 16px; }
  .academy-values__grid { grid-template-columns: 1fr; }
 }
+
+.academy-pick-intro { padding-top: 130px; text-align: center; max-width: 960px; }
+.academy-pick-intro .eyebrow { justify-content: center; }
+.academy-pick-intro h1 { font-size: clamp(2.8rem,4.5vw,4.6rem); line-height: 1.12; margin: 20px 0; }
+.academy-pick-intro p { max-width: 65ch; margin: 14px auto; }
+.academy-choices { padding-top: 32px; }
+.academy-hub .academy-choices .home-academy__card { border: 1px solid var(--line); border-radius: 26px; box-shadow: 0 10px 25px #4010110c; }
+.academy-choices .home-academy__card > img { aspect-ratio: 2.5; }
+.academy-choices .home-academy__copy { gap: 14px; padding: 26px; }
+.academy-choices h3 { font-family: var(--font-body); font-size: 1.8rem; text-transform: none; font-weight: 800; }
+.academy-choices .eyebrow { font-size: .8rem; letter-spacing: .08em; }
+.academy-choices .btn { width: 100%; justify-content: center; border-radius: 12px; }
+.academy-welcome h2 { font-size: clamp(3rem,5.3vw,5.6rem); line-height: 1.08; font-style: italic; margin: 25px 0; }
+.academy-welcome h2 span { color: var(--maroon); }
+@media(max-width:960px) { .academy-pick-intro { padding-top: 110px; } .academy-choices .home-academy__grid { gap: 22px; } .academy-choices .home-academy__card > img { aspect-ratio: 2.8; } }
