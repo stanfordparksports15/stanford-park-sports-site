@@ -223,7 +223,7 @@ def head(title, desc, page):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v={"20261126trainingstyle" if page in ("index.html", "private-group-training.html") else ("20261121payment" if page == "help-more-kids-play.html" else "20261109")}">
+<link rel="stylesheet" href="assets/css/styles.css?v={"20261203premier" if page in ("index.html", "private-group-training.html") else ("20261121payment" if page == "help-more-kids-play.html" else "20261109")}">
 </head>
 <body data-page="{page}">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -514,10 +514,11 @@ def home():
       <div class="hero__mbg">{img("5220", "Stanford Park Sports coach blowing a whistle while coaching", sizes="100vw", eager=True)}<span class="hero__mchip">{icon("shield")}501(c)(3) nonprofit · Bay Area · Since 2021</span></div>
       <span class="np-badge fade-up">{icon("shield")} Registered 501(c)(3) nonprofit</span>
       <span class="eyebrow fade-up">School sports programs · Bay Area · Since 2021</span>
-      <h1 id="hero-title" class="display hero__title">
-        <span class="line"><span>We do more than <em>coach.</em></span></span>
-        <span class="line"><span>We build <em>character.</em></span></span>
+      <h1 id="hero-title" class="display hero__title hero__title--premier">
+        <span class="line"><span>The Bay Area’s premier</span></span>
+        <span class="line"><span><em>Sports enrichment program.</em></span></span>
       </h1>
+      <p class="hero__subtitle fade-up d1">On your campus. Beyond your campus.</p>
       <p class="lede fade-up d1">Professional school sports programs and private group training for Bay Area families. Our experienced coaches bring high-quality instruction, skill development, and character-building to a wide range of sports.</p>
       <div class="btn-row fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
