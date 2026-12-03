@@ -1202,7 +1202,7 @@ def athletic_performance():
 </section>
 <section class="section ap-coach" aria-labelledby="ap-coach-title">
   <div class="container ap-coach__grid">
-    <div class="ap-coach__photo">{img("coach-bryce", "Coach Bryce on the field at Stanford Park Sports", sizes="(max-width: 960px) 100vw, 40vw")}</div>
+    <div class="ap-coach__photo">{img("coach-bryce-portrait", "Coach Bryce, Stanford Park Sports coach", sizes="(max-width: 960px) 100vw, 40vw")}</div>
     <div><span class="eyebrow">Meet your head coach</span><h2 id="ap-coach-title" class="display h-lg">Coach <span class="outline">Bryce</span></h2><p class="lede">Head Coach · SPS Performance Club</p><p>Coach Bryce will lead our youth athletic development program.</p><p class="ap-coach__bio">Full biography coming soon.</p></div>
   </div>
 </section>
