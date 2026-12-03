@@ -824,7 +824,7 @@ def programs():
         else:
             reg_attrs = 'href="contact.html?role=Parent#form-title"'
         cards += f'''<article class="program reveal" data-sport="{k}">
-        <div class="program__top"><span class="program__sport">{icon(k, sw=1.8)}{sport}</span><span class="program__price">{price}</span></div>
+        <div class="program__top"><span class="program__sport">{icon(k, sw=1.8)}{sport}</span></div>
         <div class="program__school">{program_logo(school)}<h3>{school}</h3></div>
         <dl>
           <div><dt>{icon("calendar")}<span class="sr-only">Day</span></dt><dd>{day} · {dates}</dd></div>
