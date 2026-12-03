@@ -529,7 +529,7 @@ def home():
       <p class="lede fade-up d1">Professional school sports programs and private group training for Bay Area families. Our experienced coaches bring high-quality instruction, skill development, and character-building to a wide range of sports.</p>
       <div class="btn-row hero-program-links fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
-        <a class="btn btn--ghost" href="programs.html">School Programs {ARROW}</a>
+        <a class="btn btn--ghost" href="programs.html">On-Campus Programs {ARROW}</a>
         <a class="btn btn--ghost" href="sps-academy.html">Off-Campus Programs {ARROW}</a>
       </div>
     </div>
