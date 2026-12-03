@@ -513,7 +513,7 @@ def home():
     <div class="hero__copy">
       <div class="hero__mbg">{img("5220", "Stanford Park Sports coach blowing a whistle while coaching", sizes="100vw", eager=True)}<span class="hero__mchip">{icon("shield")}501(c)(3) nonprofit · Bay Area · Since 2021</span></div>
       <span class="np-badge fade-up">{icon("shield")} Registered 501(c)(3) nonprofit</span>
-      <span class="eyebrow fade-up">School sports programs · Bay Area · Since 2021</span>
+      <span class="eyebrow fade-up">Sports enrichment programs · Bay Area · Since 2021</span>
       <h1 id="hero-title" class="display hero__title hero__title--premier">
         <span class="line"><span>The Bay Area’s premier</span></span>
         <span class="line"><span><em>Sports enrichment program.</em></span></span>
