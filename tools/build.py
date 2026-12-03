@@ -1192,7 +1192,7 @@ def athletic_performance():
     </div>
     <figure class="ap-hero__media">
       {img("performance-main-7231", "Coach Bryce demonstrating a lunge to young athletes in the gym", eager=True)}
-      <figcaption>Move with purpose. Play with confidence.</figcaption>
+      <figcaption>Stronger with every move.</figcaption>
     </figure>
   </div>
 </section>
