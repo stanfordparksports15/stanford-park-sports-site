@@ -1815,3 +1815,12 @@ section[aria-label="Ways to get involved"] + section[aria-labelledby="donate-tit
 .academy-weekly-grid h3 { font-size: 1.55rem; }
 .academy-weekly-grid .btn { padding-inline: 12px; font-size: .85rem; }
 @media(max-width:960px) { .academy-weekly-grid { grid-template-columns: 1fr; } }
+
+/* Keep the welcoming introduction compact and programs immediately after it. */
+.academy-hub > .academy-welcome:first-child { padding-top: 115px; padding-bottom: 40px; }
+.academy-hub > .academy-welcome:first-child h1 { font-size: clamp(2.8rem,4.3vw,4.8rem); }
+.academy-hub > .academy-welcome:first-child .academy-welcome__grid { gap: 50px; }
+.academy-hub > .academy-welcome:first-child p { margin-block: 16px; }
+.academy-hub > .academy-welcome:first-child .academy-collage { max-width: 470px; justify-self: end; }
+.academy-hub > .academy-choices { padding-top: 30px; padding-bottom: 50px; }
+@media(max-width:960px) { .academy-hub > .academy-welcome:first-child { padding-top: 105px; padding-bottom: 20px; } .academy-hub > .academy-welcome:first-child .academy-welcome__grid { gap: 24px; } .academy-hub > .academy-welcome:first-child .academy-collage { display: none; } .academy-hub > .academy-welcome:first-child h1 { font-size: clamp(2.8rem,10vw,4rem); } }
