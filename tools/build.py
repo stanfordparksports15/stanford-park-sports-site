@@ -522,7 +522,7 @@ def home():
       <div class="btn-row hero-program-links fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
         <a class="btn btn--ghost" href="programs.html">School Programs {ARROW}</a>
-        <a class="btn btn--ghost" href="sps-academy.html">Off-Campus Programs</a>
+        <a class="btn btn--ghost" href="sps-academy.html">Off-Campus Programs {ARROW}</a>
       </div>
     </div>
 
