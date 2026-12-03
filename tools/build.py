@@ -641,7 +641,7 @@ def home():
       </article>
       <article class="home-academy__card">
         {img("performanceclub-hero", "Coach demonstrating a training exercise to young SPS athletes", sizes="(max-width: 960px) 100vw, 50vw")}
-        <div class="home-academy__copy"><span class="eyebrow">Athletic development · Ages 5–14</span><h3 class="display h-sm">SPS Performance Club</h3><p>Build speed, strength, agility, and conditioning with positive coaching and a stronger foundation for every sport.</p><a class="btn" href="/academy/athletic-performance">Explore Performance Club {ARROW}</a></div>
+        <div class="home-academy__copy"><span class="eyebrow">Athletic development · Ages 5–14</span><h3 class="display h-sm">Athletic Development</h3><p>Build speed, strength, agility, and conditioning with positive coaching and a stronger foundation for every sport.</p><a class="btn" href="/academy/athletic-performance">Explore Athletic Development {ARROW}</a></div>
       </article>
     </div>
   </div>
@@ -1182,8 +1182,8 @@ def athletic_performance():
   <div class="container ap-hero__grid">
     <div class="ap-hero__copy">
       <span class="eyebrow">Stanford Park Sports · Academy</span>
-      <h1 id="ap-title" class="display"><span>Performance Club</span></h1>
-      <p class="ap-subtitle" style="color:#000;font-weight:800">Speed | Strength | Agility | Conditioning</p>
+      <h1 id="ap-title" class="display"><span>Athletic Development</span></h1>
+      <p class="ap-subtitle" style="color:#000;font-weight:800">Speed • Strength • Balance • Confidence</p>
       <p class="lede" style="color:#000;font-weight:800">Move better. Feel stronger. Have fun.</p>
       <p>This is where kids learn to sprint with good technique, coordinate their movements, and feel more in control of their bodies. Through fun exercises and games, they develop balance, strength, core control, and mobility—building confidence for every sport and everyday play.</p>
       <p>Our coaches guide each child with encouragement and age-appropriate challenges, helping beginners and experienced athletes grow at their own pace.</p>
@@ -1204,7 +1204,7 @@ def athletic_performance():
 <section class="section ap-coach" aria-labelledby="ap-coach-title">
   <div class="container ap-coach__grid">
     <div class="ap-coach__photo">{img("coach-bryce-portrait", "Coach Bryce, Stanford Park Sports coach", sizes="(max-width: 960px) 100vw, 40vw")}</div>
-    <div><span class="eyebrow">Meet your head coach</span><h2 id="ap-coach-title" class="display h-lg">Coach <span class="outline">Bryce</span></h2><p class="lede">Head Coach · Performance Club</p><p>Coach Bryce will lead our youth athletic development program.</p><p class="ap-coach__bio">Full biography coming soon.</p></div>
+    <div><span class="eyebrow">Meet your head coach</span><h2 id="ap-coach-title" class="display h-lg">Coach <span class="outline">Bryce</span></h2><p class="lede">Head Coach · Athletic Development</p><p>Coach Bryce will lead our youth athletic development program.</p><p class="ap-coach__bio">Full biography coming soon.</p></div>
   </div>
 </section>
 <section class="section ap-training" aria-labelledby="ap-training-title">
@@ -1228,14 +1228,14 @@ def athletic_performance():
   <div class="container ap-intro">
     <div><span class="eyebrow">Built for every sport</span><h2 id="ap-foundation" class="display h-lg">The foundation<br>for <span class="outline">what’s next.</span></h2></div>
     <div class="ap-prose">
-      <p>Performance Club is designed to help young athletes become faster, stronger, more explosive, and more confident. Our training focuses on developing fundamental athletic abilities that translate into improved performance across all sports, including basketball, soccer, football, volleyball, and more.</p>
+      <p>Athletic Development is designed to help young athletes become faster, stronger, more explosive, and more confident. Our training focuses on developing fundamental athletic abilities that translate into improved performance across all sports, including basketball, soccer, football, volleyball, and more.</p>
       <p>Led by experienced coaches, our program combines speed development, running mechanics, agility drills, coordination, endurance, and age-appropriate strength and conditioning in a positive and motivating environment.</p>
-      <p>Whether your child is looking to improve their athletic performance or simply develop a stronger foundation for sports, Performance Club provides professional training to help every athlete reach their potential.</p>
+      <p>Whether your child is looking to improve their athletic performance or simply develop a stronger foundation for sports, Athletic Development provides professional training to help every athlete reach their potential.</p>
     </div>
   </div>
 </section>
 </main>'''
-    write("academy/athletic-performance/index.html", head("Performance Club | Stanford Park Sports", "Speed, strength, agility and conditioning for athletes ages 5–14. A 10-week youth development program led by Coach Bryce in the Menlo Park / Palo Alto area.", page) + header(page) + body + footer())
+    write("academy/athletic-performance/index.html", head("Athletic Development | Stanford Park Sports", "Speed, strength, agility and conditioning for athletes ages 5–14. A 10-week youth development program led by Coach Bryce in the Menlo Park / Palo Alto area.", page) + header(page) + body + footer())
 
 
 def academy_basketball():
@@ -1255,7 +1255,7 @@ def sps_academy():
 <section class="section home-academy academy-choices" id="academy-programs"><div class="container"><div class="home-academy__grid academy-weekly-grid">
 <article class="home-academy__card"><h3 class="display h-sm">Basketball</h3>{img("giving-academy", "SPS basketball players and coaches together")}<div class="home-academy__copy"><span class="eyebrow">Learn. Play. Build confidence.</span><p class="academy-day">Sundays &amp; Mondays</p><p>Dribble, shoot, pass, and enjoy the game. Build fundamentals, make friends, and learn to compete with confidence.</p><a class="btn" href="/academy/basketball">View basketball</a></div></article>
 <article class="home-academy__card"><h3 class="display h-sm">Soccer</h3>{img("giving-spsf", "Young athletes enjoying soccer with their coach")}<div class="home-academy__copy"><span class="eyebrow">Footwork. Teamwork. Fun.</span><p class="academy-day">Thursdays</p><p>Build dribbling, passing, and ball control through friendly training and game play. Grow your confidence with every touch.</p><a class="btn" href="/academy/soccer">View soccer</a></div></article>
-<article class="home-academy__card"><h3 class="display h-sm">Performance Training</h3>{img("performanceclub-hero", "Coach demonstrating an athletic training exercise to young athletes")}<div class="home-academy__copy"><span class="eyebrow">Move. Grow. Feel stronger.</span><p class="academy-day">Saturdays</p><p>Fun, age-appropriate strength and conditioning. Build speed, agility, balance, and confidence for every sport.</p><p>For boys and girls in TK–8th grade. Registration coming soon.</p><a class="btn" href="/academy/athletic-performance">View performance training</a></div></article>
+<article class="home-academy__card"><h3 class="display h-sm">Athletic Development</h3>{img("performanceclub-hero", "Coach demonstrating an athletic training exercise to young athletes")}<div class="home-academy__copy"><span class="eyebrow">Move. Grow. Feel stronger.</span><p class="academy-day">Saturdays</p><p>Fun, age-appropriate strength and conditioning. Build speed, agility, balance, and confidence for every sport.</p><p>For boys and girls in TK–8th grade. Registration coming soon.</p><a class="btn" href="/academy/athletic-performance">View athletic development</a></div></article>
 </div></div></section>
 <div class="pt-ribbon"><span>Boys &amp; girls · TK–8th grade</span><span>Beginners to advanced</span><span>Professional coaching</span></div>
 <section class="section academy-values"><div class="container academy-values__grid"><article>{icon("basketball")}<h2>Learn the essentials</h2><p>Develop strong fundamentals through clear instruction, purposeful repetition, and fun activities that keep players engaged.</p></article><article>{icon("users")}<h2>Find your people</h2><p>Meet other young athletes, make friends, and enjoy getting better together.</p></article><article>{icon("heart")}<h2>Grow beyond the game</h2><p>Build confidence and learn to compete with effort, resilience, teamwork, and respect for others.</p></article></div></section>
