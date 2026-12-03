@@ -1826,3 +1826,8 @@ section[aria-label="Ways to get involved"] + section[aria-labelledby="donate-tit
 @media(max-width:960px) { .academy-hub > .academy-welcome:first-child { padding-top: 105px; padding-bottom: 20px; } .academy-hub > .academy-welcome:first-child .academy-welcome__grid { gap: 24px; } .academy-hub > .academy-welcome:first-child .academy-collage { display: none; } .academy-hub > .academy-welcome:first-child h1 { font-size: clamp(2.8rem,10vw,4rem); } }
 
 .academy-choices .home-academy__card > h3 { padding: 22px 24px; margin: 0; color: var(--maroon); background: var(--paper); }
+
+.hero-program-links { grid-template-columns: 1fr; justify-items: start; }
+.hero-program-links > .btn { width: min(100%, 410px); justify-content: space-between; }
+.hero-program-links > .btn:first-child { grid-column: auto; }
+@media(max-width:960px) { .hero-program-links { justify-items: stretch; } .hero-program-links > .btn { width: 100%; } }
