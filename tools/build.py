@@ -814,7 +814,7 @@ def programs():
     for k in [k for k in ["soccer", "basketball", "football", "cheer", "run"] if counts.get(k)]:
         filt += f'<button class="filter" type="button" data-filter="{k}" aria-pressed="false">{icon(k, sw=1.8)}{labels[k]} <span class="count">{counts.get(k, 0)}</span></button>'
     cards = ""
-    for school, k, sport, day, dates, time, loc, note, price, reg in PROGRAMS:
+    for school, k, sport, day, dates, time, loc, note, price, reg in sorted(PROGRAMS, key=lambda program: program[0].casefold()):
         n = f'<p class="note">{note}</p>' if note else ""
         if reg.startswith("http"):
             reg_attrs = f'href="{reg}" target="_blank" rel="noopener"'
