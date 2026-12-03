@@ -839,8 +839,6 @@ def programs():
       <p class="lede">Find your child’s school, pick a sport and tap Register to save your spot.</p>
     </div>
     <p class="programs-note reveal">{icon("info")}<span><strong>Please note:</strong> Not every school program is listed here, as many schools manage their own registrations through their internal systems. For the most accurate and up to date information, please check with your school’s administration or <a href="contact.html">contact us</a>.</span></p>
-    <div class="filters" role="group" aria-label="Filter programs by sport">{filt}</div>
-    <p id="filter-status" class="sr-only" aria-live="polite"></p>
     <div class="programs-grid" data-stagger="0.05">{cards}</div>
   </div>
 </section>
