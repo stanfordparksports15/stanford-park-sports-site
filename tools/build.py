@@ -228,7 +228,7 @@ def head(title, desc, page):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v={"20261203pathways" if page in ("index.html", "private-group-training.html", "sps-academy.html") else ("20261121payment" if page == "help-more-kids-play.html" else "20261109")}">
+<link rel="stylesheet" href="assets/css/styles.css?v={"20261203stats" if page in ("index.html", "private-group-training.html", "sps-academy.html") else ("20261121payment" if page == "help-more-kids-play.html" else "20261109")}">
 </head>
 <body data-page="{page}">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -546,8 +546,6 @@ def home():
     <div class="stats" data-stagger="0.08">
       <div class="stat reveal">{icon("school", "corner", 1.5)}<span class="stat__num" data-count="50" data-suffix="+">50+</span><span class="stat__label">Bay Area partner schools, public and private</span></div>
       <div class="stat reveal">{icon("users", "corner", 1.5)}<span class="stat__num" data-count="1000" data-suffix="+">1,000+</span><span class="stat__label">Students playing every week</span></div>
-      <div class="stat reveal">{icon("soccer", "corner", 1.5)}<span class="stat__num" data-count="7" data-suffix="+">7+</span><span class="stat__label">Sports your students can play</span></div>
-      <div class="stat reveal">{icon("clock", "corner", 1.5)}<span class="stat__num" data-count="5">5</span><span class="stat__label">Program formats, from PE to camps</span></div>
     </div>
   </div>
 </section>

@@ -1842,3 +1842,5 @@ section[aria-label="Ways to get involved"] + section[aria-labelledby="donate-tit
 .hero-program-links > .btn:hover { background: var(--maroon); color: white; transform: translateY(-2px); }
 .hero-program-links > .btn svg { flex: 0 0 22px; }
 @media(max-width:960px) { .hero-program-links > .btn { width: 100%; } }
+
+.hero-stats .stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
