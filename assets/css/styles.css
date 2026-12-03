@@ -1844,3 +1844,9 @@ section[aria-label="Ways to get involved"] + section[aria-labelledby="donate-tit
 @media(max-width:960px) { .hero-program-links > .btn { width: 100%; } }
 
 .hero-stats .stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
+
+.academy-card-details { display: grid; gap: 0; width: 100%; margin: 0; }
+.academy-card-details > div { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.academy-card-details dt { font-weight: 800; color: var(--ink); font-size: .85rem; margin-bottom: 5px; }
+.academy-card-details dd { margin: 0; color: var(--ink-2); line-height: 1.5; }
+.academy-weekly-grid .home-academy__copy { gap: 20px; }
