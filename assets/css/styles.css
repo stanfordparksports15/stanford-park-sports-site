@@ -1835,3 +1835,10 @@ section[aria-label="Ways to get involved"] + section[aria-labelledby="donate-tit
 .hero__title--premier { transform: none; font-style: italic; padding-left: 0; text-align: left; }
 
 .hero__title--premier .line:last-child, .hero__title--premier em { color: var(--maroon); font-style: italic; }
+
+/* Matching homepage pathways. */
+.hero-program-links { gap: 12px; }
+.hero-program-links > .btn { width: min(100%, 430px); background: var(--paper); color: var(--maroon); border: 2px solid var(--maroon); border-radius: 12px; padding: 19px 24px; box-shadow: 0 3px 0 #8e131612; transition: background .2s, color .2s, transform .2s; }
+.hero-program-links > .btn:hover { background: var(--maroon); color: white; transform: translateY(-2px); }
+.hero-program-links > .btn svg { flex: 0 0 22px; }
+@media(max-width:960px) { .hero-program-links > .btn { width: 100%; } }
