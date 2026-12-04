@@ -842,7 +842,7 @@ def programs():
         <span class="eyebrow">Programs</span>
         <h1 id="programs-title" class="display h-lg">On-Campus <span class="outline">Programs</span></h1>
       </div>
-      <p class="lede">Find your child’s school, pick a sport and tap Register to save your spot.</p>
+      <div><p class="lede">Find your child’s school, pick a sport and tap Register to save your spot.</p><a class="btn" style="margin-top:22px" href="contact.html">Add Your School</a></div>
     </div>
     <p class="programs-note reveal">{icon("info")}<span><strong>Please note:</strong> Not every school program is listed here, as many schools manage their own registrations through their internal systems. For the most accurate and up to date information, please check with your school’s administration or <a href="contact.html">contact us</a>.</span></p>
     <div class="programs-grid" data-stagger="0.05">{cards}</div>
