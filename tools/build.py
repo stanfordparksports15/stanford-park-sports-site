@@ -238,11 +238,11 @@ def head(title, desc, page):
 def header(page):
     links = "".join(f'<a href="{h}"{CUR if h == page else ""}>{t}</a>' for h, t in NAV)
     mlinks = "".join(f'<li><a class="m-link" href="{h}"{CUR if h == page else ""}>{t}</a></li>' for h, t in [("index.html", "Home")] + NAV)
-    program_options = '<a href="/programs.html">On-Campus Programs</a><a aria-disabled="true" style="opacity:.5;cursor:default">Off-Campus Programs</a>'
+    program_options = '<a href="/programs.html">On-Campus Programs</a><a href="/sps-academy">Off-Campus Programs</a>'
     links = links.replace('<a href="programs.html"' + (CUR if page == "programs.html" else "") + '>Programs</a>', '<details class="academy-nav"><summary>Programs <span aria-hidden="true">⌄</span></summary><div class="academy-dropdown">' + program_options + '</div></details>')
     mlinks = mlinks.replace('<li><a class="m-link" href="programs.html"' + (CUR if page == "programs.html" else "") + '>Programs</a></li>', '<li><details class="academy-mobile"><summary>Programs <span aria-hidden="true">⌄</span></summary><div class="academy-mobile__links">' + program_options + '</div></details></li>')
-    links += '<a aria-disabled="true" style="opacity:.5;cursor:default">SPS Academy</a>'
-    mlinks += '<li><a class="m-link" aria-disabled="true" style="opacity:.5;cursor:default">SPS Academy</a></li>'
+    links += '<a href="/sps-academy">SPS Academy</a>'
+    mlinks += '<li><a class="m-link" href="/sps-academy">SPS Academy</a></li>'
     return f'''<header class="site-header">
   <div class="container nav">
     <a class="brand" href="index.html" aria-label="Stanford Park Youth Sports home"><img src="assets/img/logo.png" alt="Stanford Park Youth Sports" width="640" height="184"></a>
@@ -536,7 +536,7 @@ def home():
       <div class="btn-row hero-program-links fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
         <a class="btn btn--ghost" href="programs.html">On-Campus Programs {ARROW}</a>
-        <a class="btn btn--ghost" aria-disabled="true" style="opacity:.5;cursor:default">Off-Campus Programs {ARROW}</a>
+        <a class="btn btn--ghost" href="/sps-academy">Off-Campus Programs {ARROW}</a>
       </div>
     </div>
 
