@@ -320,7 +320,7 @@ def mpic(mphoto, photo, alt):
             + img(photo, alt, eager=True) + '</picture>')
 
 
-def page_hero(crumb, lines, lede, photo, alt, actions="", mphoto=None, note="", msmall=False):
+def page_hero(crumb, lines, lede, photo, alt, actions="", mphoto=None, note="", msmall=False, caption=""):
     title = "".join(f'<span class="line"><span{OUTC if o else ""}>{t}</span></span>' for t, o in lines)
     return f'''<section class="page-hero{' page-hero--msmall' if msmall else ''}">
   {FIELD_SVG}
@@ -332,7 +332,7 @@ def page_hero(crumb, lines, lede, photo, alt, actions="", mphoto=None, note="", 
       {f'<p class="page-hero__note m-only">{note}</p>' if note else ""}
       {f'<div class="btn-row fade-up d3">{actions}</div>' if actions else ""}
     </div>
-    <div class="page-hero__media">{mpic(mphoto, photo, alt) if mphoto else img(photo, alt, eager=True)}</div>
+    {'<div>' if caption else ""}<div class="page-hero__media">{mpic(mphoto, photo, alt) if mphoto else img(photo, alt, eager=True, extra=' style="object-position:50% 25%"' if caption else "")}</div>{f'<p style="margin:14px 0 0;font-weight:700;color:#971719">{caption}</p></div>' if caption else ""}
   </div>
 </section>
 '''
@@ -698,8 +698,8 @@ def about():
     body = f'''<main id="main">
 {page_hero("About us", [("Our", False), ("story", True)],
             "Since 2021, Stanford Park Sports has brought professional coaching directly onto school campuses across the Bay Area: after school, PE, recess, before school and camps.",
-            "4993", "Stanford Park Sports coach on a school field under a blue sky",
-            f'<a class="btn" href="contact.html">Partner with us {ARROW}</a><a class="btn btn--ghost" href="programs.html">Current programs</a>', mphoto="coaches")}
+            "founder7314", "Petr Ropek, founder of Stanford Park Sports, with young athletes on a field",
+            f'<a class="btn" href="contact.html">Partner with us {ARROW}</a><a class="btn btn--ghost" href="programs.html">Current programs</a>', caption="Petr Ropek · Founder, Stanford Park Sports")}
 
 {sports_band(True)}
 
