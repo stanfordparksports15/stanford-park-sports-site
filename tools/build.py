@@ -238,11 +238,11 @@ def head(title, desc, page):
 def header(page):
     links = "".join(f'<a href="{h}"{CUR if h == page else ""}>{t}</a>' for h, t in NAV)
     mlinks = "".join(f'<li><a class="m-link" href="{h}"{CUR if h == page else ""}>{t}</a></li>' for h, t in [("index.html", "Home")] + NAV)
-    program_options = '<a href="/programs.html">On-Campus Programs</a><a href="/sps-academy">Off-Campus Programs</a>'
+    program_options = '<a href="/programs.html">On-Campus Programs</a><a href="/sps-academy.html">Off-Campus Programs</a>'
     links = links.replace('<a href="programs.html"' + (CUR if page == "programs.html" else "") + '>Programs</a>', '<details class="academy-nav"><summary>Programs <span aria-hidden="true">⌄</span></summary><div class="academy-dropdown">' + program_options + '</div></details>')
     mlinks = mlinks.replace('<li><a class="m-link" href="programs.html"' + (CUR if page == "programs.html" else "") + '>Programs</a></li>', '<li><details class="academy-mobile"><summary>Programs <span aria-hidden="true">⌄</span></summary><div class="academy-mobile__links">' + program_options + '</div></details></li>')
-    links += '<a href="/sps-academy">SPS Academy</a>'
-    mlinks += '<li><a class="m-link" href="/sps-academy">SPS Academy</a></li>'
+    links += '<a href="/sps-academy.html">SPS Academy</a>'
+    mlinks += '<li><a class="m-link" href="/sps-academy.html">SPS Academy</a></li>'
     return f'''<header class="site-header">
   <div class="container nav">
     <a class="brand" href="index.html" aria-label="Stanford Park Youth Sports home"><img src="assets/img/logo.png" alt="Stanford Park Youth Sports" width="640" height="184"></a>
@@ -277,7 +277,7 @@ def footer():
         <ul class="footer-links">
           <li><a href="about.html">About us</a></li>
           <li><a href="programs.html">Current programs</a></li>
-          <li><a href="/sps-academy">SPS Academy</a></li>
+          <li><a href="/sps-academy.html">SPS Academy</a></li>
           <li><a href="schools.html">For schools</a></li>
           <li><a href="get-involved.html">Get involved</a></li>
           <li><a href="{DONATE_URL}">Donate</a></li>
@@ -291,7 +291,7 @@ def footer():
           <li><a href="about.html#offerings">Recess</a></li>
           <li><a href="about.html#offerings">Before school</a></li>
           <li><a href="about.html#offerings">Camps</a></li>
-          <li><a href="/sps-academy">Off-Campus Programs</a></li>
+          <li><a href="/sps-academy.html">Off-Campus Programs</a></li>
         </ul>
       </div>
       <div>
@@ -536,7 +536,7 @@ def home():
       <div class="btn-row hero-program-links fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
         <a class="btn btn--ghost" href="programs.html">On-Campus Programs {ARROW}</a>
-        <a class="btn btn--ghost" href="/sps-academy">Off-Campus Programs {ARROW}</a>
+        <a class="btn btn--ghost" href="/sps-academy.html">Off-Campus Programs {ARROW}</a>
       </div>
     </div>
 
@@ -1257,7 +1257,7 @@ def basketball_sessions():
 
 def academy_soccer():
     page = "academy/soccer"
-    body = f'''<main id="main" class="academy-hub"><section class="academy-welcome"><div class="container academy-welcome__grid"><div><span class="eyebrow">SPS Academy · Boys &amp; girls · TK–8th grade</span><h1 class="display">Soccer.<br><span>Let’s play.</span></h1><p class="lede">Training every Thursday.</p><p>Friendly coaching for beginners and advanced players. Develop dribbling, passing, ball control, and game understanding while having fun and building confidence.</p><p>Learn to compete with teamwork, effort, and sportsmanship. Families from every school are welcome.</p><p>Exact times, location, pricing, and registration details are coming soon.</p><a class="btn" href="/contact.html?role=Parent">Ask about soccer</a><p><a href="/sps-academy">All Academy programs</a></p></div><figure class="academy-collage__main">{img("giving-spsf", "Children playing soccer with their coach", eager=True)}</figure></div></section></main>'''
+    body = f'''<main id="main" class="academy-hub"><section class="academy-welcome"><div class="container academy-welcome__grid"><div><span class="eyebrow">SPS Academy · Boys &amp; girls · TK–8th grade</span><h1 class="display">Soccer.<br><span>Let’s play.</span></h1><p class="lede">Training every Thursday.</p><p>Friendly coaching for beginners and advanced players. Develop dribbling, passing, ball control, and game understanding while having fun and building confidence.</p><p>Learn to compete with teamwork, effort, and sportsmanship. Families from every school are welcome.</p><p>Exact times, location, pricing, and registration details are coming soon.</p><a class="btn" href="/contact.html?role=Parent">Ask about soccer</a><p><a href="/sps-academy.html">All Academy programs</a></p></div><figure class="academy-collage__main">{img("giving-spsf", "Children playing soccer with their coach", eager=True)}</figure></div></section></main>'''
     write("academy/soccer/index.html", head("Soccer | SPS Academy", "Thursday soccer training for boys and girls in TK–8th grade. Beginners and advanced players welcome.", page) + header(page) + body + footer())
 
 def sps_academy():
