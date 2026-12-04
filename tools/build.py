@@ -87,7 +87,7 @@ PHONE_DISPLAY = "(650) 785-9029"
 PHONE_TEL = "+16507859029"
 ADDRESS = "825 Live Oak Ave, Unit E, Menlo Park, CA 94025"
 
-NAV = [("schools.html", "For Schools"), ("about.html", "About"), ("programs.html", "Programs"),
+NAV = [("about.html", "About"), ("programs.html", "Programs"),
        ("get-involved.html", "Get Involved"), ("donate.html", "Foundation"), ("contact.html", "Contact")]
 
 SPORTS = [
