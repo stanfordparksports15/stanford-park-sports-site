@@ -228,7 +228,7 @@ def head(title, desc, page):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v={"20261203carddetails" if page in ("index.html", "private-group-training.html", "sps-academy.html") else ("20261121payment" if page == "help-more-kids-play.html" else "20261109")}">
+<link rel="stylesheet" href="assets/css/styles.css?v={"20261204offerings" if page in ("index.html", "about.html", "private-group-training.html", "sps-academy.html") else ("20261121payment" if page == "help-more-kids-play.html" else "20261109")}">
 </head>
 <body data-page="{page}">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -447,6 +447,16 @@ def format_cards(items):
     return out
 
 
+def offering_cards():
+    entries = [
+        ("On-Campus Enrichment Programs", "After-school · PE · Recess · Before-school · Camps", "Professional coaching on your school campus, with programs that fit your school community.", "flagcard", "Children enjoying sports on their school field", "/programs.html"),
+        ("Off-Campus Skill Training", "SPS Academy", "Build fundamentals, confidence, and a love for the game with friendly coaching beyond the school day.", "i5196", "Young basketball players with their coach", "/sps-academy"),
+        ("Private Training", "Group &amp; individual", "Personalized coaching for your child or a group of friends. We coordinate the coach, enrollment, payments, and location.", "basket6161", "Coach working with a small group of basketball players", "/private-group-training"),
+        ("Camps", "Summer · Holidays · School breaks", "Stay active, make friends, and enjoy more time playing sports during school breaks. Ask us about upcoming camps.", "basket6941", "Camp athletes and coaches together", "/contact.html?interest=Camps"),
+    ]
+    return "".join(f'''<article class="offering-card reveal"><div class="offering-card__photo">{img(photo, alt, sizes="(max-width: 700px) 100vw, 50vw")}</div><div class="offering-card__copy"><h3>{title}</h3><p class="offering-card__label">{label}</p><p>{description}</p><a class="btn" href="{url}">Explore<span class="sr-only"> {title}</span></a></div></article>''' for title, label, description, photo, alt, url in entries)
+
+
 def step_cards():
     return "".join(f'''<div class="step reveal"><div class="step__card"><span class="step__icon">{icon(STEP_ICONS[i], sw=1.8)}</span><h3>{t}</h3><p>{d}</p></div></div>''' for i, (t, d) in enumerate(STEPS))
 
@@ -484,13 +494,7 @@ def write(name, html):
 
 # ================================================================= HOME
 def home():
-    formats = format_cards(SCHOOL_FORMATS)
-
-    formats += f'''<a class="format format--more reveal" href="contact.html">
-        <span class="format__no">06</span>
-        <div class="format__icon">{icon("plus", sw=2)}</div>
-        <h3>And more</h3><p>Clinics, special events or something custom. Tell us what your school needs and we\u2019ll build it.</p><span class="format__when">Let\u2019s talk {ARROW}</span>
-      </a>'''
+    formats = offering_cards()
     sports = "".join(f'''<article class="sport reveal">{icon(k, "sport__icon", 1.6)}<div><h3>{n}</h3><p>{d}</p></div></article>''' for k, n, d in SPORTS)
     sports += f'''<a class="sport sport--more reveal" href="contact.html">{icon("plus", "sport__icon", 1.6)}<div><h3>And more</h3><p>Have something specific in mind? Ask us.</p></div></a>'''
     trust = "".join(f'<li class="trust__item reveal"><div><h3>{t}</h3><p>{d}</p></div></li>' for t, d in SAFETY)
@@ -588,12 +592,12 @@ def home():
   <div class="container">
     <div class="section-head section-head--split reveal">
       <div style="display:grid;gap:18px">
-        <span class="eyebrow">What we run for schools</span>
-        <h2 id="formats-title" class="display h-lg"><span class="d-only">Five ways</span><span class="m-only">Ways</span> <span class="outline">to partner</span></h2>
+        <span class="eyebrow">Explore our programs</span>
+        <h2 id="formats-title" class="display h-lg">Find your <span class="outline">way to play.</span></h2>
       </div>
-      <p class="lede">Choose one format or combine them. Every program fits into your school day and runs on your campus.</p>
+      <p class="lede">On campus, off campus, in a private session, or at camp—find the right fit for your child.</p>
     </div>
-    <div class="formats" data-stagger="0.1">{formats}</div>
+    <div class="program-offerings" data-stagger="0.1">{formats}</div>
   </div>
 </section>
 
@@ -688,13 +692,7 @@ def home():
 
 # ================================================================= ABOUT
 def about():
-    offers = format_cards(FORMATS)
-
-    offers += f'''<a class="format format--more reveal" href="contact.html">
-        <span class="format__no">06</span>
-        <div class="format__icon">{icon("plus", sw=2)}</div>
-        <h3>And more</h3><p>Clinics, special events or something custom. Tell us what your school needs and we\u2019ll build it.</p><span class="format__when">Let\u2019s talk {ARROW}</span>
-      </a>'''
+    offers = offering_cards()
     body = f'''<main id="main">
 {page_hero("About us", [("Our", False), ("story", True)],
             "Since 2021, Stanford Park Sports has brought professional coaching to children across the Bay Area through on-campus enrichment programs, off-campus training, private group training, and camps.",
@@ -765,9 +763,9 @@ def about():
         <span class="eyebrow">Offerings</span>
         <h2 id="offer-title" class="display h-lg">How we <span class="outline">play</span></h2>
       </div>
-      <p class="lede">Every format runs on or near your school campus, so getting kids moving never adds to a family’s commute.</p>
+      <p class="lede">Professional coaching, skill development, and fun—on campus and beyond.</p>
     </div>
-    <div class="formats" data-stagger="0.1">{offers}</div>
+    <div class="program-offerings" data-stagger="0.1">{offers}</div>
   </div>
 </section>
 
@@ -1283,7 +1281,7 @@ def private_group_training():
     page = "private-group-training.html"
     sport_cards = "".join(f'<article>{icon(key)}<h3>{"Running club" if key == "run" else name}</h3><p>{description}</p></article>' for key,name,description in SPORTS if key != "football")
     body = f'''<main id="main" class="private-training">
-<section class="pt-hero">{FIELD_SVG}<div class="container pt-split"><div class="pt-hero-copy"><span class="eyebrow">Your friends. Your sport. Your next level.</span><h1 class="display">Private group<br><span>training.</span></h1><p class="lede">Bring your group. We’ll bring the coaching.</p><p>Professional sports coaching for groups of 6–20 friends, classmates, or teammates. Get ready for a school season, sharpen your skills, or simply have fun together.</p><p class="pt-hero-proof">Already coaching families privately across many different schools.</p><a class="btn" href="#training-inquiry">Request group training</a></div><div class="pt-collage"><figure class="pt-collage-main">{img("performanceclub-hero", "An SPS coach guiding young athletes through an exercise in the gym", eager=True)}</figure><figure class="pt-collage-inset">{img("giving-joy", "Coach and young athletes having fun together in a gym", sizes="260px", eager=True)}<figcaption>Better together.</figcaption></figure><div class="pt-group-seal"><strong>6–20</strong><span>kids in your crew</span></div></div></div></section>
+<section class="pt-hero">{FIELD_SVG}<div class="container pt-split"><div class="pt-hero-copy"><span class="eyebrow">Your friends. Your sport. Your next level.</span><h1 class="display">Private<br><span>training.</span></h1><p class="lede">Your goals. Our coaching.</p><p>Professional sports coaching for individuals and groups. Train one-on-one or bring 6–20 friends, classmates, or teammates to get ready for a school season, sharpen your skills, or simply have fun together.</p><p class="pt-hero-proof">Already coaching families privately across many different schools.</p><a class="btn" href="#training-inquiry">Request private training</a></div><div class="pt-collage"><figure class="pt-collage-main">{img("performanceclub-hero", "An SPS coach guiding young athletes through an exercise in the gym", eager=True)}</figure><figure class="pt-collage-inset">{img("giving-joy", "Coach and young athletes having fun together in a gym", sizes="260px", eager=True)}<figcaption>Better together.</figcaption></figure><div class="pt-group-seal"><strong>6–20</strong><span>kids in your crew</span></div></div></div></section>
 <div class="pt-ribbon"><span>Professional coaches</span><span>Your group. Your goals.</span><span>We handle the details</span></div>
 <section class="section" id="training-inquiry"><div class="container pt-split"><figure>{img("giving-banner", "SPS athletes and coaches gathered on an outdoor sports court")}</figure><div class="pt-inquiry-card"><span class="eyebrow">Let’s build your training plan</span><h2 class="display h-lg">Tell us about<br><span class="outline">your group.</span></h2><p>Share your sport, the number and ages of participants, your goals, and your preferred schedule and location. Our team will follow up with availability, session options, and pricing. We’ll coordinate the professional coach, location, family enrollment, and payments.</p><p class="pt-note">Training details are confirmed with our team before booking.</p><form class="pt-inquiry" action="contact.html#form-title" method="get"><input type="hidden" name="role" value="Parent"><div class="field"><label for="pt-sport">What sport is your family looking for?</label><select id="pt-sport" name="training_sport" required><option value="">Choose a sport</option><option>Basketball</option><option>Soccer</option><option>Volleyball</option><option>Tennis</option><option>Running club</option><option>Cheerleading</option></select></div><div class="field"><label for="pt-size">How many kids are in your group? <span class="opt">(optional)</span></label><input id="pt-size" type="number" name="training_size" min="1" max="100" placeholder="Typically 6–20 kids"></div><button class="btn" type="submit">Continue your inquiry</button><p class="pt-note">Next, share your contact details and preferred schedule. This is an inquiry, not a booking.</p></form>
 <p class="pt-note">Or email <a href="mailto:{EMAIL}?subject=Private%20group%20training">{EMAIL}</a></p></div></div></section>
@@ -1292,7 +1290,7 @@ def private_group_training():
 
 <section class="section pt-finish"><div class="container"><span class="eyebrow">We do more than coach. We build character.</span><h2 class="display h-lg">Make your next<br>move <span>together.</span></h2><p>Choose your sport. Gather your group. We’ll bring the coaching and coordinate enrollment, payments, and location.</p><a class="btn btn--cream" href="#training-inquiry">Build your group’s plan</a></div></section>
 </main>'''
-    write(page, head("Private Group Training | Stanford Park Sports", "Professional private group sports training for friends and teammates in the Bay Area. Explore sports and request a training plan for your group.", page) + header(page) + body + footer())
+    write(page, head("Private Training | Stanford Park Sports", "Professional private group sports training for friends and teammates in the Bay Area. Explore sports and request a training plan for your group.", page) + header(page) + body + footer())
 
 # ================================================= FAMILY GIVING CAMPAIGN
 def help_more_kids_play():
