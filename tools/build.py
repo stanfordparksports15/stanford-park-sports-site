@@ -697,7 +697,7 @@ def about():
       </a>'''
     body = f'''<main id="main">
 {page_hero("About us", [("Our", False), ("story", True)],
-            "Since 2021, Stanford Park Sports has brought professional coaching directly onto school campuses across the Bay Area: after school, PE, recess, before school and camps.",
+            "Since 2021, Stanford Park Sports has brought professional coaching to children across the Bay Area through on-campus enrichment programs, off-campus training, private group training, and camps.",
             "founder7314", "Petr Ropek, founder of Stanford Park Sports, with young athletes on a field",
             f'<a class="btn" href="contact.html">Partner with us {ARROW}</a><a class="btn btn--ghost" href="programs.html">Current programs</a>', caption="Petr Ropek · Founder, Stanford Park Sports")}
 
