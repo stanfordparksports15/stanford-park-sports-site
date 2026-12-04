@@ -277,6 +277,7 @@ def footer():
         <ul class="footer-links">
           <li><a href="about.html">About us</a></li>
           <li><a href="programs.html">Current programs</a></li>
+          <li><a href="/sps-academy">SPS Academy</a></li>
           <li><a href="schools.html">For schools</a></li>
           <li><a href="get-involved.html">Get involved</a></li>
           <li><a href="{DONATE_URL}">Donate</a></li>
@@ -290,6 +291,7 @@ def footer():
           <li><a href="about.html#offerings">Recess</a></li>
           <li><a href="about.html#offerings">Before school</a></li>
           <li><a href="about.html#offerings">Camps</a></li>
+          <li><a href="/sps-academy">Off-Campus Programs</a></li>
         </ul>
       </div>
       <div>
