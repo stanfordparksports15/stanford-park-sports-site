@@ -324,7 +324,7 @@ def page_hero(crumb, lines, lede, photo, alt, actions="", mphoto=None, note="", 
     title = "".join(f'<span class="line"><span{OUTC if o else ""}>{t}</span></span>' for t, o in lines)
     return f'''<section class="page-hero{' page-hero--msmall' if msmall else ''}">
   {FIELD_SVG}
-  <div class="container page-hero__grid">
+  <div class="container page-hero__grid"{' style="align-items:start"' if caption else ""}>
     <div class="page-hero__copy">
       <nav class="crumbs fade-up" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">{crumb}</span></nav>
       <h1 class="display page-hero__title text-maroon">{title}</h1>
