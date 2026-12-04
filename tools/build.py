@@ -332,7 +332,7 @@ def page_hero(crumb, lines, lede, photo, alt, actions="", mphoto=None, note="", 
       {f'<p class="page-hero__note m-only">{note}</p>' if note else ""}
       {f'<div class="btn-row fade-up d3">{actions}</div>' if actions else ""}
     </div>
-    {'<div style="max-width:460px;width:100%;justify-self:center">' if caption else ""}<div class="page-hero__media"{' style="aspect-ratio:auto;border-radius:32px;animation:none"' if caption else ""}>{mpic(mphoto, photo, alt) if mphoto else img(photo, alt, eager=True, extra=' style="height:auto;display:block"' if caption else "")}</div>{f'<p style="margin:14px 0 0;font-weight:700;color:#971719">{caption}</p></div>' if caption else ""}
+    {'<div style="max-width:340px;width:100%;justify-self:center">' if caption else ""}<div class="page-hero__media"{' style="aspect-ratio:auto;border-radius:32px;animation:none"' if caption else ""}>{mpic(mphoto, photo, alt) if mphoto else img(photo, alt, eager=True, extra=' style="height:auto;display:block"' if caption else "")}</div>{f'<p style="margin:14px 0 0;font-weight:700;color:#971719">{caption}</p></div>' if caption else ""}
   </div>
 </section>
 '''
