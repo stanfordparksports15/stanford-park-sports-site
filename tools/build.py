@@ -971,12 +971,8 @@ def schools():
 
 # ================================================================= DONATE
 def donate():
-    tiers = [("$50", "Equipment & supplies", "Balls, cones, pinnies and gear for a program."),
-             ("$250", "A full semester", "Could help a student take part in school-based programming."),
-             ("$2,500", "An academy season", "Could help support professional training for young athletes."),
-             ("$5,000", "A new school", "Could help launch a program at a school that needs one.")]
-    tier_html = "".join(f'''<a class="tier reveal" href="{DONATE_URL}">
-        <span style="font-weight:700">Example of impact</span><span class="tier__amt">{a}</span><h3>{t}</h3><p>{d}</p><span class="tier__cta">Donate now {ARROW}</span></a>''' for a, t, d in tiers)
+    impact_examples = [("heart", "Equipment &amp; Coaching", "Give kids the tools and professional coaching to build skills, confidence, and a love for sports."), ("grad", "Scholarships", "Help make high-quality sports programs accessible to children whose families need financial support."), ("school", "Programs at More Schools", "Help bring sports, mentorship, and more opportunities to play to schools serving under-resourced families.")]
+    tier_html = "".join(f'<article class="impact__card reveal"><div class="format__icon">{icon(ic, sw=1.8)}</div><h3>{title}</h3><p>{description}</p></article>' for ic, title, description in impact_examples)
     ways = [("heart", "Give online", "One-time or monthly, by card or bank, through our secure Donorbox page.", f'<a class="btn btn--sm" href="{DONATE_URL}">Donate now {icon("external")}</a>'),
             ("send", "Bank transfer", "ACH or wire transfer. Email us and we\u2019ll send instructions.", f'<a class="btn btn--sm btn--ghost" href="mailto:{EMAIL}?subject=Bank%20transfer%20donation">Email us</a>'),
             ("mail", "Mail a check", f"Payable to Stanford Park Sports Foundation, {ADDRESS}.", ""),
@@ -1000,9 +996,10 @@ def donate():
         <span class="eyebrow">Your impact</span>
         <h2 id="tiers-title" class="display h-lg">Every gift <span class="outline">gets kids playing</span></h2>
       </div>
-      <p class="lede">These amounts are examples of what your generosity can help make possible. Give any amount—every gift matters.</p>
+      <p class="lede">Your generosity helps more children learn, grow, and belong through sports. Every gift makes a difference.</p>
     </div>
-    <p style="margin:0 0 28px;max-width:850px"><strong>Examples, not designated donations.</strong> Gifts support the foundation’s overall work, including coaching, equipment, scholarships, and programs where they are needed most. Choosing an amount does not assign your donation to a specific item or program.</p><div class="tiers" data-stagger="0.08">{tier_html}</div>
+    <div class="impact" data-stagger="0.08">{tier_html}</div>
+    <div style="margin-top:32px"><a class="btn" href="{DONATE_URL}">Donate Now</a><p style="margin-top:16px;max-width:800px">Your gift supports the foundation’s overall work, helping us respond where children and schools need us most.</p></div>
     <p class="match reveal">{icon("users")} <span><strong>Double your gift:</strong> many employers match donations to 501(c)(3) nonprofits. Check with your HR team.</span></p>
   </div>
 </section>
