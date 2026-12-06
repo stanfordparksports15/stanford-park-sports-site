@@ -685,6 +685,8 @@ def home():
 </section>
 </main>
 '''
+    for destination in ("/sps-academy.html", "/sps-academy", "/academy/basketball", "/academy/athletic-performance"):
+        body = body.replace(f'href="{destination}"', 'aria-disabled="true" style="opacity:.5;cursor:default"')
     write("index.html", head("Stanford Park Youth Sports | Sports Programs for Bay Area Schools",
                              "Professional after-school, recess, before-school and camp sports programs for Bay Area schools. Trusted by 50+ schools with 1,000+ students every week.",
                              "index.html") + header("index.html") + body + footer())
