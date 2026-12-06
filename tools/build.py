@@ -972,11 +972,11 @@ def schools():
 # ================================================================= DONATE
 def donate():
     tiers = [("$50", "Equipment & supplies", "Balls, cones, pinnies and gear for a program."),
-             ("$250", "A full semester", "Covers one student\u2019s full semester of school-based programming."),
-             ("$2,500", "An academy season", "A season of professional training for a group of students."),
-             ("$5,000", "A new school", "Launches a brand-new program at a school that needs one.")]
+             ("$250", "A full semester", "Could help a student take part in school-based programming."),
+             ("$2,500", "An academy season", "Could help support professional training for young athletes."),
+             ("$5,000", "A new school", "Could help launch a program at a school that needs one.")]
     tier_html = "".join(f'''<a class="tier reveal" href="{DONATE_URL}">
-        <span class="tier__amt">{a}</span><h3>{t}</h3><p>{d}</p><span class="tier__cta">Give {a} {ARROW}</span></a>''' for a, t, d in tiers)
+        <span style="font-weight:700">Example of impact</span><span class="tier__amt">{a}</span><h3>{t}</h3><p>{d}</p><span class="tier__cta">Donate now {ARROW}</span></a>''' for a, t, d in tiers)
     ways = [("heart", "Give online", "One-time or monthly, by card or bank, through our secure Donorbox page.", f'<a class="btn btn--sm" href="{DONATE_URL}">Donate now {icon("external")}</a>'),
             ("send", "Bank transfer", "ACH or wire transfer. Email us and we\u2019ll send instructions.", f'<a class="btn btn--sm btn--ghost" href="mailto:{EMAIL}?subject=Bank%20transfer%20donation">Email us</a>'),
             ("mail", "Mail a check", f"Payable to Stanford Park Sports Foundation, {ADDRESS}.", ""),
@@ -1000,9 +1000,9 @@ def donate():
         <span class="eyebrow">Your impact</span>
         <h2 id="tiers-title" class="display h-lg">Every gift <span class="outline">gets kids playing</span></h2>
       </div>
-      <p class="lede">Pick an amount to see what it makes possible, or give any amount you like.</p>
+      <p class="lede">These amounts are examples of what your generosity can help make possible. Give any amount—every gift matters.</p>
     </div>
-    <div class="tiers" data-stagger="0.08">{tier_html}</div>
+    <p style="margin:0 0 28px;max-width:850px"><strong>Examples, not designated donations.</strong> Gifts support the foundation’s overall work, including coaching, equipment, scholarships, and programs where they are needed most. Choosing an amount does not assign your donation to a specific item or program.</p><div class="tiers" data-stagger="0.08">{tier_html}</div>
     <p class="match reveal">{icon("users")} <span><strong>Double your gift:</strong> many employers match donations to 501(c)(3) nonprofits. Check with your HR team.</span></p>
   </div>
 </section>
