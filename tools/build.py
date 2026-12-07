@@ -451,7 +451,7 @@ def offering_cards():
     entries = [
         ("On-Campus Enrichment Programs", "After-school · PE · Recess · Before-school · Camps", "Professional coaching on your school campus in basketball, soccer, volleyball, tennis, flag football, cheerleading, and run club—with programs that fit your school community.", "oncampus-group-20261206", "Stanford Park Sports coaches and students together on the school basketball court", "/programs.html"),
         ("Off-Campus Skill Training", "SPS Academy", "Build fundamentals, confidence, and a love for the game with friendly coaching beyond the school day.", "i5196", "Young basketball players with their coach", "/sps-academy"),
-        ("Private Training", "Group &amp; individual", "Personalized coaching for your child or a group of friends. We coordinate the coach, enrollment, payments, and location.", "basket6161", "Coach working with a small group of basketball players", "/private-group-training"),
+        ("Private Training", "Group &amp; individual", "Personalized coaching for your child or a group of friends. We coordinate the coach, enrollment, payments, and location.", "private3475", "Three young athletes smiling in Stanford Park Sports Foundation shirts", "/private-group-training"),
         ("Camps", "Summer · Holidays · School breaks", "Stay active, make friends, and enjoy more time playing sports during school breaks. Ask us about upcoming camps.", "camps7368", "SPS Academy athletes and coaches together in front of the Stanford Park Sports bus", "/contact.html?interest=Camps"),
     ]
     def offering_media(photo, alt, title):
