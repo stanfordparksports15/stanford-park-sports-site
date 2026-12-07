@@ -362,7 +362,7 @@ def foundation_section():
       </div>
       <div class="fdn__copy">
         <span class="eyebrow">We’re a nonprofit</span>
-        <h2 id="fdn-title" class="display h-lg">Every kid <span class="outline">gets to play.</span></h2>
+        <h2 id="fdn-title" class="display h-lg"><span style="display:block;white-space:nowrap">Every kid</span><span class="outline" style="display:block;font-size:.84em;white-space:nowrap">gets to play.</span></h2>
         <p class="lede">Stanford Park Sports is run by the Stanford Park Sports Foundation, a registered 501(c)(3) nonprofit. Too many children in underserved Bay Area schools are left out of sports because of cost or access. We change that with scholarships, free programs and new school partnerships.</p>
         <ul class="checks">
           <li>{icon("check", sw=3)} Scholarships and free programs for families who need them</li>
