@@ -1181,7 +1181,7 @@ def athletic_performance():
     body = f'''<main id="main" class="ap-page">
 <section class="ap-hero" aria-labelledby="ap-title">
   <div class="container ap-hero__grid">
-    <div class="ap-hero__copy"><aside aria-label="Monthly athlete assessments" style="background:#971719;color:#fffdf8;border-radius:18px;padding:20px 24px;margin-bottom:28px;box-shadow:5px 5px 0 #97171918"><p style="font-size:clamp(1.15rem,2vw,1.5rem);font-weight:800;margin:0 0 7px;color:inherit">Monthly assessments. Real progress.</p><p style="font-size:.98rem;line-height:1.55;margin:0;color:inherit">Every child assessed monthly, with results and progress recorded over time.</p></aside>
+    <div class="ap-hero__copy"><aside aria-label="Monthly athlete assessments" style="background:#971719;color:#fffdf8;border:4px solid #e8bb4d;border-radius:18px;padding:20px 24px;margin-bottom:28px;box-shadow:0 0 0 3px #fff4cf,0 8px 25px #c99a3233"><p style="font-size:clamp(1.15rem,2vw,1.5rem);font-weight:800;margin:0 0 7px;color:inherit">Monthly assessments. Real progress.</p><p style="font-size:.98rem;line-height:1.55;margin:0;color:inherit">Every child assessed monthly, with results and progress recorded over time.</p></aside>
       <span class="eyebrow">Stanford Park Sports · Academy</span>
       <h1 id="ap-title" class="display"><span>Strength &amp; Conditioning</span></h1>
       <p class="ap-subtitle" style="color:#000;font-weight:800">Speed • Strength • Balance • Confidence</p>
