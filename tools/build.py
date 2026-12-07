@@ -651,17 +651,8 @@ def home():
 
 <section class="section home-academy" aria-labelledby="next-level-title">
   <div class="container">
-    <div class="section-head"><span class="eyebrow">Beyond school enrichment</span><h2 id="next-level-title" class="display h-lg">Take your game<br><span class="outline">to the next level</span></h2><p class="lede">Ready to take your game to the next level? Join our off-campus training with experienced coaches who help you build skills, strength, and confidence.</p></div>
-    <div class="home-academy__grid">
-      <article class="home-academy__card">
-        {img("i5196", "Young basketball players training with Stanford Park Sports", sizes="(max-width: 960px) 100vw, 50vw")}
-        <div class="home-academy__copy"><span class="eyebrow">SPS Academy · Basketball</span><h3 class="display h-sm">Basketball</h3><p>Take the next step in basketball with focused skill development and coaching that builds confidence on the court.</p><a class="btn" href="/academy/basketball">Explore basketball</a></div>
-      </article>
-      <article class="home-academy__card">
-        {img("performanceclub-hero", "Coach demonstrating a training exercise to young SPS athletes", sizes="(max-width: 960px) 100vw, 50vw")}
-        <div class="home-academy__copy"><span class="eyebrow">Athletic development · Boys &amp; girls · K–8th grade</span><h3 class="display h-sm">Strength &amp; Conditioning</h3><p>Build speed, strength, agility, and conditioning with positive coaching and a stronger foundation for every sport.</p><a class="btn" href="/academy/athletic-performance">Explore Strength &amp; Conditioning {ARROW}</a></div>
-      </article>
-    </div>
+    <div class="section-head"><span class="eyebrow">Beyond school enrichment</span><h2 id="next-level-title" class="display h-lg">SPS Academy<br><span class="outline">Take your game to another level</span></h2><p class="lede">Join our off-campus training with experienced coaches who help you build skills, strength, and confidence.</p></div>
+    <a class="btn" href="/sps-academy.html">Explore SPS Academy {ARROW}</a>
   </div>
 </section>
 
