@@ -1176,7 +1176,7 @@ def athletic_performance():
     page = "academy/athletic-performance"
     highlights = ["Speed and acceleration training", "Agility and footwork development", "Strength and conditioning", "Running mechanics and endurance", "Balance, coordination, and injury-prevention fundamentals", "Athletic confidence and discipline"]
     highlight_html = "".join(f'<li><span class="ap-number">0{i + 1}</span><h3>{text}</h3>{icon("check")}</li>' for i, text in enumerate(highlights))
-    facts = [("Who can join", "Boys &amp; girls · K–8th grade"), ("Frequency", "Once per week"), ("Session", "75 minutes"), ("Season", "10 weeks"), ("Location", "Angell Field · 295 Galvez Street, Stanford, CA 94305"), ("Schedule", "Saturdays · 4:30–5:45 PM"), ("Head Coach", "Coach Bryce")]
+    facts = [("Who can join", "Boys &amp; girls · K–8th grade"), ("Frequency", "Once per week"), ("Session", "90 minutes"), ("Availability", "Year-round"), ("Location", "The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025"), ("Schedule", "Saturdays · 3:00–4:30 PM"), ("Head Coach", "Coach Bryce")]
     fact_html = "".join(f'<div><dt>{label}</dt><dd>{value}</dd></div>' for label, value in facts)
     body = f'''<main id="main" class="ap-page">
 <section class="ap-hero" aria-labelledby="ap-title">
@@ -1190,7 +1190,7 @@ def athletic_performance():
       <p>Our coaches guide each child with encouragement and age-appropriate challenges, helping beginners and experienced athletes grow at their own pace.</p>
       <p>These movement fundamentals matter at every age—from childhood through high school and adulthood. Balance, strength, coordination, and mobility build a foundation for lifelong movement. In this K–8th grade program, we adapt each exercise to your child’s age and ability.</p>
       <a class="btn" href="https://form.fillout.com/t/5ZEUNPH6Caus">Register now {ARROW}</a>
-      <div class="ap-hero__tags"><span>Boys &amp; girls · K–8th grade</span><span>75 minutes</span><span>10 weeks</span></div>
+      <div class="ap-hero__tags"><span>Boys &amp; girls · K–8th grade</span><span>90 minutes</span><span>Year-round</span></div>
     </div>
     <div class="sc-collage"><div class="sc-collage__grid"><figure>{img("sc7384", "Young athletes smiling together during training", eager=True)}</figure><figure>{img("sc7400", "Coach and young athletes practicing core strength together")}</figure><figure>{img("performance-main-7231", "Coach Bryce demonstrating a lunge to young athletes in the gym")}</figure><figure>{img("sc6438", "Young athlete practicing coordination over training obstacles")}</figure><figure>{img("basket6161", "Coach demonstrating movement technique to young athletes")}</figure></div><p class="sc-collage__caption">Stronger with every move.</p></div>
     <style>.assessment-sign{{position:relative;animation:assessment-float 4s ease-in-out infinite}}.assessment-sign::before,.assessment-sign::after{{content:"➜";position:absolute;top:50%;font-size:38px;line-height:1;color:#971719;pointer-events:none}}.assessment-sign::before{{left:-46px;transform:translateY(-50%) rotate(-12deg)}}.assessment-sign::after{{right:-46px;transform:translateY(-50%) rotate(192deg)}}@media(max-width:700px){{.assessment-sign::before,.assessment-sign::after{{font-size:28px;top:-22px}}.assessment-sign::before{{left:12px;transform:rotate(55deg)}}.assessment-sign::after{{right:12px;transform:rotate(125deg)}}}}@keyframes assessment-float{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-6px)}}}}@media(prefers-reduced-motion:reduce){{.assessment-sign{{animation:none}}}}.sc-collage{{align-self:center;width:100%;padding:10px}}.sc-collage__grid{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}.sc-collage figure{{margin:0;overflow:hidden;aspect-ratio:4/3;border:5px solid #fffdf8;border-radius:18px;box-shadow:0 8px 24px #34101020;transform:rotate(2deg)}}.sc-collage figure:first-child{{grid-column:1/-1;aspect-ratio:5/4;border-color:#971719;border-radius:60px 18px 18px 18px;transform:rotate(-2deg)}}.sc-collage figure:nth-child(4){{transform:rotate(-2deg)}}.sc-collage img{{width:100%;height:100%;object-fit:cover;display:block}}.sc-collage figure:first-child img{{object-position:50% 65%}}.sc-collage figure:nth-child(2) img{{object-position:50% 40%;transform:scale(1.08);transform-origin:50% 40%}}.sc-collage__caption{{font-weight:800;color:#971719;text-align:center;margin:20px 0 0}}@media(max-width:600px){{.sc-collage{{padding:8px}}.sc-collage__grid{{gap:9px}}.sc-collage figure{{border-width:3px}}}}</style>
@@ -1224,7 +1224,7 @@ def athletic_performance():
 
 
 <section class="section ap-registration" id="registration" aria-labelledby="ap-registration-title">
-  <div class="container"><span class="eyebrow">Your next step starts here</span><h2 id="ap-registration-title" class="display h-lg">Register<br><span>Now</span></h2><p>Ready to build strength, coordination, and confidence? Complete the registration form to join us.</p><p class="ap-registration__schedule">Saturdays · 4:30–5:45 PM<br>Angell Field · 295 Galvez Street, Stanford, CA 94305</p><a class="btn" href="https://form.fillout.com/t/5ZEUNPH6Caus">Register now {ARROW}</a></div>
+  <div class="container"><span class="eyebrow">Your next step starts here</span><h2 id="ap-registration-title" class="display h-lg">Register<br><span>Now</span></h2><p>Ready to build strength, coordination, and confidence? Complete the registration form to join us.</p><p class="ap-registration__schedule">Saturdays · 3:00–4:30 PM<br>The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025</p><a class="btn" href="https://form.fillout.com/t/5ZEUNPH6Caus">Register now {ARROW}</a></div>
 </section>
 <section class="section" aria-labelledby="ap-foundation">
   <div class="container ap-intro">
@@ -1237,7 +1237,7 @@ def athletic_performance():
   </div>
 </section>
 </main>'''
-    write("academy/athletic-performance/index.html", head("Strength &amp; Conditioning | Stanford Park Sports", "Speed, strength, agility and conditioning for boys and girls in K–8th grade. A 10-week youth development program led by Coach Bryce in the Angell Field · 295 Galvez Street, Stanford, CA 94305.", page) + header(page) + body + footer())
+    write("academy/athletic-performance/index.html", head("Strength &amp; Conditioning | Stanford Park Sports", "Speed, strength, agility and conditioning for boys and girls in K–8th grade. A year-round youth development program with 90-minute sessions led by Coach Bryce at The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025.", page) + header(page) + body + footer())
 
 
 def academy_basketball():
