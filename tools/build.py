@@ -449,14 +449,14 @@ def format_cards(items):
 
 def offering_cards():
     entries = [
-        ("On-Campus Enrichment Programs", "After-school · PE · Recess · Before-school · Camps", "Professional coaching on your school campus in basketball, soccer, volleyball, tennis, flag football, cheerleading, and run club—with programs that fit your school community.", "flagcard", "Children enjoying sports on their school field", "/programs.html"),
+        ("On-Campus Enrichment Programs", "After-school · PE · Recess · Before-school · Camps", "Professional coaching on your school campus in basketball, soccer, volleyball, tennis, flag football, cheerleading, and run club—with programs that fit your school community.", "n23", "Stanford Park Sports coach leading students on their school campus", "/programs.html"),
         ("Off-Campus Skill Training", "SPS Academy", "Build fundamentals, confidence, and a love for the game with friendly coaching beyond the school day.", "i5196", "Young basketball players with their coach", "/sps-academy"),
         ("Private Training", "Group &amp; individual", "Personalized coaching for your child or a group of friends. We coordinate the coach, enrollment, payments, and location.", "basket6161", "Coach working with a small group of basketball players", "/private-group-training"),
         ("Camps", "Summer · Holidays · School breaks", "Stay active, make friends, and enjoy more time playing sports during school breaks. Ask us about upcoming camps.", "basket6941", "Camp athletes and coaches together", "/contact.html?interest=Camps"),
     ]
     def offering_media(photo, alt, title):
         if title == "Off-Campus Skill Training":
-            photos = [("i5196", "Basketball players with their SPS coach"), ("i1035", "SPS soccer players with their coach on the field"), ("sc7400", "Coach guiding young athletes through core strength training"), ("sc6438", "SPS athlete developing coordination over training obstacles")]
+            photos = [("i5196", "Basketball players with their SPS coach"), ("i1035", "SPS soccer players with their coach on the field"), ("sc7400", "Coach guiding young athletes through core strength training"), ("flagcard", "Young flag football players on the field")]
             tiles = "".join('<div style="min-width:0;min-height:0;overflow:hidden">' + img(key, caption, sizes="(max-width:700px) 50vw, 25vw") + '</div>' for key, caption in photos)
             return '<div class="offering-card__photo" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:4px;background:#fffdf8">' + tiles + '</div>'
         return '<div class="offering-card__photo">' + img(photo, alt, sizes="(max-width:700px) 100vw, 50vw") + '</div>'
