@@ -763,7 +763,7 @@ def about():
     <div class="section-head section-head--split reveal">
       <div style="display:grid;gap:18px">
         <span class="eyebrow">Offerings</span>
-        <h2 id="offer-title" class="display h-lg">How we <span class="outline">play</span></h2>
+        <h2 id="offer-title" class="display h-lg">What we <span class="outline">do</span></h2>
       </div>
       <p class="lede">Professional coaching, skill development, and fun—on campus and beyond.</p>
     </div>
