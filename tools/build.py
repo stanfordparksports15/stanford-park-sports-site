@@ -549,7 +549,7 @@ def home():
     <div class="collage" aria-label="Photos from our programs">
       <div class="collage__layer collage__main" data-depth="0.4">{img("n23", "Stanford Park Sports coach in a shirt reading We do more than coach. We build character, leading a group of students with basketballs on a school court", sizes="(max-width: 960px) 90vw, 45vw", eager=True, extra=' style="object-position:28% 50%"')}</div>
       <div class="collage__layer collage__b" data-depth="1.1"><figure class="polaroid" style="margin:0;position:relative">{img("n544", "Stanford Park Sports coaching team smiling together on a school blacktop", sizes="260px", eager=True)}<figcaption>Coach-led</figcaption></figure></div>
-      <div class="collage__layer collage__a" data-depth="1.4"><figure class="polaroid" style="margin:0;position:relative">{img("gym", "Students cheering with their Stanford Park Sports coach in the school gym", sizes="260px", eager=True)}<figcaption>On/Off your campus</figcaption></figure></div>
+      <div class="collage__layer collage__a" data-depth="1.4"><figure class="polaroid" style="margin:0;position:relative">{img("flagcard", "Young flag football players in Stanford Park Sports shirts on the field", sizes="260px", eager=True)}<figcaption>On/Off your campus</figcaption></figure></div>
       <div class="collage__layer badge-spin" data-depth="0.9" aria-hidden="true">
         <svg class="ring" viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#circ" textLength="486" lengthAdjust="spacing">TRUSTED BY BAY AREA SCHOOLS · 1,000+ KIDS EVERY WEEK ·</textPath></text></svg>
         <span class="badge-spin__center"><b>50+</b><small>Schools</small></span>
