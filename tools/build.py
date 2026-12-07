@@ -1236,6 +1236,14 @@ def athletic_performance():
     </div>
   </div>
 </section>
+<section class="section" aria-labelledby="sc-support-title" style="background:#f5ebdf;text-align:center">
+  <div class="container" style="max-width:800px">
+    <span class="eyebrow">Support our foundation</span>
+    <h2 id="sc-support-title" class="display h-lg">Like what<br><span style="color:#971719">we’re doing?</span></h2>
+    <p class="lede" style="margin:24px auto 30px;max-width:50ch">Help more children experience the benefits of sports. Your donation supports the Stanford Park Sports Foundation’s work to expand access to coaching, equipment, and opportunities to play.</p>
+    <a class="btn" href="https://stanfordparksports.com/help-more-kids-play#payment">Donate to our foundation {ARROW}</a>
+  </div>
+</section>
 </main>'''
     write("academy/athletic-performance/index.html", head("Strength &amp; Conditioning | Stanford Park Sports", "Speed, strength, agility and conditioning for boys and girls in K–8th grade. A year-round youth development program with 90-minute sessions led by Coach Bryce at The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025.", page) + header(page) + body + footer())
 
