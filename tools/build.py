@@ -1191,10 +1191,8 @@ def athletic_performance():
       <a class="btn" href="#registration">Registration coming soon {ARROW}</a>
       <div class="ap-hero__tags"><span>Ages 5–14</span><span>75 minutes</span><span>10 weeks</span></div>
     </div>
-    <figure class="ap-hero__media">
-      {img("performance-main-7231", "Coach Bryce demonstrating a lunge to young athletes in the gym", eager=True)}
-      <figcaption>Stronger with every move.</figcaption>
-    </figure>
+    <div class="sc-collage"><div class="sc-collage__grid"><figure>{img("sc7384", "Young athletes smiling together during training", eager=True)}</figure><figure>{img("sc7400", "Coach and young athletes practicing core strength together")}</figure><figure>{img("performance-main-7231", "Coach Bryce demonstrating a lunge to young athletes in the gym")}</figure><figure>{img("sc6438", "Young athlete practicing coordination over training obstacles")}</figure><figure>{img("basket6161", "Coach demonstrating movement technique to young athletes")}</figure></div><p class="sc-collage__caption">Stronger with every move.</p></div>
+    <style>.sc-collage{{align-self:center;width:100%;padding:10px}}.sc-collage__grid{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}.sc-collage figure{{margin:0;overflow:hidden;aspect-ratio:4/3;border:5px solid #fffdf8;border-radius:18px;box-shadow:0 8px 24px #34101020;transform:rotate(2deg)}}.sc-collage figure:first-child{{grid-column:1/-1;aspect-ratio:5/4;border-color:#971719;border-radius:60px 18px 18px 18px;transform:rotate(-2deg)}}.sc-collage figure:nth-child(4){{transform:rotate(-2deg)}}.sc-collage img{{width:100%;height:100%;object-fit:cover;display:block}}.sc-collage figure:first-child img{{object-position:50% 65%}}.sc-collage figure:nth-child(2) img{{object-position:50% 70%}}.sc-collage__caption{{font-weight:800;color:#971719;text-align:center;margin:20px 0 0}}@media(max-width:600px){{.sc-collage{{padding:8px}}.sc-collage__grid{{gap:9px}}.sc-collage figure{{border-width:3px}}}}</style>
   </div>
 </section>
 <div class="ap-stripe" aria-hidden="true">Faster. Stronger. More confident.</div>
