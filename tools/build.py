@@ -1214,8 +1214,8 @@ def athletic_performance():
     <div class="section-head"><span class="eyebrow">Program highlights</span><h2 id="ap-training-title" class="display h-lg">Train with <span class="outline">purpose.</span></h2></div>
     <div class="ap-training__grid"><ul class="ap-highlights">{highlight_html}</ul>
       <div class="ap-training__photos">
-        {img("performance-exercise", "Young athletes practicing footwork over mini hurdles and cones")}
-        {img("performance-running", "Children sprinting together on a grass field")}
+        {img("sc6438", "SPS Academy athlete practicing coordination over training obstacles")}
+        {img("sc7400", "Stanford Park Sports coach leading young athletes through core strength training")}
         <p>Fundamental movement. Positive coaching. Confidence that carries into every game.</p>
       </div>
     </div>
