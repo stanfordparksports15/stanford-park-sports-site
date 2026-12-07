@@ -1186,7 +1186,7 @@ def athletic_performance():
       <h1 id="ap-title" class="display"><span>Strength &amp; Conditioning</span></h1>
       <p class="ap-subtitle" style="color:#000;font-weight:800">Speed • Strength • Balance • Confidence</p>
       <p class="lede" style="color:#000;font-weight:800">Move better. Feel stronger. Have fun.</p>
-      <p>This is where kids learn to sprint with good technique, coordinate their movements, and feel more in control of their bodies. Through fun exercises and games, they develop balance, strength, core control, and mobility—building confidence for every sport and everyday play.</p>
+      <p>This is where kids learn to sprint with good technique, coordinate their movements, and feel more in control of their bodies. They will develop balance, strength, core control, and mobility—building confidence for every sport and everyday play.</p>
       <p>Our coaches guide each child with encouragement and age-appropriate challenges, helping beginners and experienced athletes grow at their own pace.</p>
       <a class="btn" href="#registration">Registration coming soon {ARROW}</a>
       <div class="ap-hero__tags"><span>Ages 5–14</span><span>75 minutes</span><span>10 weeks</span></div>
