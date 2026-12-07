@@ -653,7 +653,7 @@ def home():
       </article>
       <article class="home-academy__card">
         {img("performanceclub-hero", "Coach demonstrating a training exercise to young SPS athletes", sizes="(max-width: 960px) 100vw, 50vw")}
-        <div class="home-academy__copy"><span class="eyebrow">Athletic development · Ages 5–14</span><h3 class="display h-sm">Strength &amp; Conditioning</h3><p>Build speed, strength, agility, and conditioning with positive coaching and a stronger foundation for every sport.</p><a class="btn" href="/academy/athletic-performance">Explore Strength &amp; Conditioning {ARROW}</a></div>
+        <div class="home-academy__copy"><span class="eyebrow">Athletic development · Boys &amp; girls · K–8th grade</span><h3 class="display h-sm">Strength &amp; Conditioning</h3><p>Build speed, strength, agility, and conditioning with positive coaching and a stronger foundation for every sport.</p><a class="btn" href="/academy/athletic-performance">Explore Strength &amp; Conditioning {ARROW}</a></div>
       </article>
     </div>
   </div>
@@ -1176,7 +1176,7 @@ def athletic_performance():
     page = "academy/athletic-performance"
     highlights = ["Speed and acceleration training", "Agility and footwork development", "Strength and conditioning", "Running mechanics and endurance", "Balance, coordination, and injury-prevention fundamentals", "Athletic confidence and discipline"]
     highlight_html = "".join(f'<li><span class="ap-number">0{i + 1}</span><h3>{text}</h3>{icon("check")}</li>' for i, text in enumerate(highlights))
-    facts = [("Ages", "5–14 years old"), ("Frequency", "Once per week"), ("Session", "75 minutes"), ("Season", "10 weeks"), ("Location", "Angell Field · 295 Galvez Street, Stanford, CA 94305"), ("Schedule", "Saturdays · 4:30–5:45 PM"), ("Head Coach", "Coach Bryce")]
+    facts = [("Who can join", "Boys &amp; girls · K–8th grade"), ("Frequency", "Once per week"), ("Session", "75 minutes"), ("Season", "10 weeks"), ("Location", "Angell Field · 295 Galvez Street, Stanford, CA 94305"), ("Schedule", "Saturdays · 4:30–5:45 PM"), ("Head Coach", "Coach Bryce")]
     fact_html = "".join(f'<div><dt>{label}</dt><dd>{value}</dd></div>' for label, value in facts)
     body = f'''<main id="main" class="ap-page">
 <section class="ap-hero" aria-labelledby="ap-title">
@@ -1188,8 +1188,9 @@ def athletic_performance():
       <p class="lede" style="color:#000;font-weight:800">Move better. Feel stronger. Have fun.</p>
       <p>This is where kids learn to sprint with good technique, coordinate their movements, and feel more in control of their bodies. They will develop balance, strength, core control, and mobility—building confidence for every sport and everyday play.</p>
       <p>Our coaches guide each child with encouragement and age-appropriate challenges, helping beginners and experienced athletes grow at their own pace.</p>
+      <p>These movement fundamentals matter at every age—from childhood through high school and adulthood. Balance, strength, coordination, and mobility build a foundation for lifelong movement. In this K–8th grade program, we adapt each exercise to your child’s age and ability.</p>
       <a class="btn" href="#registration">Registration coming soon {ARROW}</a>
-      <div class="ap-hero__tags"><span>Ages 5–14</span><span>75 minutes</span><span>10 weeks</span></div>
+      <div class="ap-hero__tags"><span>Boys &amp; girls · K–8th grade</span><span>75 minutes</span><span>10 weeks</span></div>
     </div>
     <div class="sc-collage"><div class="sc-collage__grid"><figure>{img("sc7384", "Young athletes smiling together during training", eager=True)}</figure><figure>{img("sc7400", "Coach and young athletes practicing core strength together")}</figure><figure>{img("performance-main-7231", "Coach Bryce demonstrating a lunge to young athletes in the gym")}</figure><figure>{img("sc6438", "Young athlete practicing coordination over training obstacles")}</figure><figure>{img("basket6161", "Coach demonstrating movement technique to young athletes")}</figure></div><p class="sc-collage__caption">Stronger with every move.</p></div>
     <style>.assessment-sign{{position:relative;animation:assessment-float 4s ease-in-out infinite}}.assessment-sign::before,.assessment-sign::after{{content:"➜";position:absolute;top:50%;font-size:38px;line-height:1;color:#971719;pointer-events:none}}.assessment-sign::before{{left:-46px;transform:translateY(-50%) rotate(-12deg)}}.assessment-sign::after{{right:-46px;transform:translateY(-50%) rotate(192deg)}}@media(max-width:700px){{.assessment-sign::before,.assessment-sign::after{{font-size:28px;top:-22px}}.assessment-sign::before{{left:12px;transform:rotate(55deg)}}.assessment-sign::after{{right:12px;transform:rotate(125deg)}}}}@keyframes assessment-float{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-6px)}}}}@media(prefers-reduced-motion:reduce){{.assessment-sign{{animation:none}}}}.sc-collage{{align-self:center;width:100%;padding:10px}}.sc-collage__grid{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}.sc-collage figure{{margin:0;overflow:hidden;aspect-ratio:4/3;border:5px solid #fffdf8;border-radius:18px;box-shadow:0 8px 24px #34101020;transform:rotate(2deg)}}.sc-collage figure:first-child{{grid-column:1/-1;aspect-ratio:5/4;border-color:#971719;border-radius:60px 18px 18px 18px;transform:rotate(-2deg)}}.sc-collage figure:nth-child(4){{transform:rotate(-2deg)}}.sc-collage img{{width:100%;height:100%;object-fit:cover;display:block}}.sc-collage figure:first-child img{{object-position:50% 65%}}.sc-collage figure:nth-child(2) img{{object-position:50% 40%;transform:scale(1.08);transform-origin:50% 40%}}.sc-collage__caption{{font-weight:800;color:#971719;text-align:center;margin:20px 0 0}}@media(max-width:600px){{.sc-collage{{padding:8px}}.sc-collage__grid{{gap:9px}}.sc-collage figure{{border-width:3px}}}}</style>
@@ -1236,7 +1237,7 @@ def athletic_performance():
   </div>
 </section>
 </main>'''
-    write("academy/athletic-performance/index.html", head("Strength &amp; Conditioning | Stanford Park Sports", "Speed, strength, agility and conditioning for athletes ages 5–14. A 10-week youth development program led by Coach Bryce in the Angell Field · 295 Galvez Street, Stanford, CA 94305.", page) + header(page) + body + footer())
+    write("academy/athletic-performance/index.html", head("Strength &amp; Conditioning | Stanford Park Sports", "Speed, strength, agility and conditioning for boys and girls in K–8th grade. A 10-week youth development program led by Coach Bryce in the Angell Field · 295 Galvez Street, Stanford, CA 94305.", page) + header(page) + body + footer())
 
 
 def academy_basketball():
