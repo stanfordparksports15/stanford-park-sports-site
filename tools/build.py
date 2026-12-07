@@ -652,7 +652,7 @@ def home():
 <section class="section home-academy" aria-labelledby="next-level-title">
   <div class="container" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:center;gap:48px"><div>
     <div class="section-head"><span class="eyebrow">Beyond school enrichment</span><h2 id="next-level-title" class="display h-lg">SPS Academy<br><span class="outline">Take your game to another level</span></h2><p class="lede">Join our off-campus training with experienced coaches who help you build skills, strength, and confidence.</p></div>
-    <a class="btn" href="/sps-academy.html">Explore SPS Academy {ARROW}</a>
+    <a class="btn" href="ACADEMY_EXPLORE_LINK">Explore SPS Academy {ARROW}</a>
     </div><div style="width:100%;max-width:440px;justify-self:center;mix-blend-mode:multiply">{img("sps-academy-shield", "SPS Academy shield logo with sports and strength training icons", extra=' style="width:100%;height:auto;object-fit:contain"')}</div>
   </div>
 </section>
@@ -685,6 +685,7 @@ def home():
 '''
     for destination in ("/sps-academy.html", "/sps-academy", "/academy/basketball", "/academy/athletic-performance"):
         body = body.replace(f'href="{destination}"', 'aria-disabled="true" style="opacity:.5;cursor:default"')
+    body = body.replace("ACADEMY_EXPLORE_LINK", "/sps-academy.html")
     write("index.html", head("Stanford Park Youth Sports | Sports Programs for Bay Area Schools",
                              "Professional after-school, recess, before-school and camp sports programs for Bay Area schools. Trusted by 50+ schools with 1,000+ students every week.",
                              "index.html") + header("index.html") + body + footer())
