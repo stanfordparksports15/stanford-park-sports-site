@@ -1189,7 +1189,7 @@ def athletic_performance():
       <p>This is where kids learn to sprint with good technique, coordinate their movements, and feel more in control of their bodies. They will develop balance, strength, core control, and mobility—building confidence for every sport and everyday play.</p>
       <p>Our coaches guide each child with encouragement and age-appropriate challenges, helping beginners and experienced athletes grow at their own pace.</p>
       <p>These movement fundamentals matter at every age—from childhood through high school and adulthood. Balance, strength, coordination, and mobility build a foundation for lifelong movement. In this K–8th grade program, we adapt each exercise to your child’s age and ability.</p>
-      <a class="btn" href="#registration">Registration coming soon {ARROW}</a>
+      <a class="btn" href="https://form.fillout.com/t/5ZEUNPH6Caus">Register now {ARROW}</a>
       <div class="ap-hero__tags"><span>Boys &amp; girls · K–8th grade</span><span>75 minutes</span><span>10 weeks</span></div>
     </div>
     <div class="sc-collage"><div class="sc-collage__grid"><figure>{img("sc7384", "Young athletes smiling together during training", eager=True)}</figure><figure>{img("sc7400", "Coach and young athletes practicing core strength together")}</figure><figure>{img("performance-main-7231", "Coach Bryce demonstrating a lunge to young athletes in the gym")}</figure><figure>{img("sc6438", "Young athlete practicing coordination over training obstacles")}</figure><figure>{img("basket6161", "Coach demonstrating movement technique to young athletes")}</figure></div><p class="sc-collage__caption">Stronger with every move.</p></div>
@@ -1224,7 +1224,7 @@ def athletic_performance():
 
 
 <section class="section ap-registration" id="registration" aria-labelledby="ap-registration-title">
-  <div class="container"><span class="eyebrow">Your next step starts here</span><h2 id="ap-registration-title" class="display h-lg">Registration<br><span>Coming Soon</span></h2><p>We’re getting ready for our first season. Registration details, pricing, and start date will be announced here.</p><p class="ap-registration__schedule">Saturdays · 4:30–5:45 PM<br>Angell Field · 295 Galvez Street, Stanford, CA 94305</p><span class="ap-registration__badge">Registration is not open yet</span></div>
+  <div class="container"><span class="eyebrow">Your next step starts here</span><h2 id="ap-registration-title" class="display h-lg">Register<br><span>Now</span></h2><p>Ready to build strength, coordination, and confidence? Complete the registration form to join us.</p><p class="ap-registration__schedule">Saturdays · 4:30–5:45 PM<br>Angell Field · 295 Galvez Street, Stanford, CA 94305</p><a class="btn" href="https://form.fillout.com/t/5ZEUNPH6Caus">Register now {ARROW}</a></div>
 </section>
 <section class="section" aria-labelledby="ap-foundation">
   <div class="container ap-intro">
