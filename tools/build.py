@@ -454,7 +454,13 @@ def offering_cards():
         ("Private Training", "Group &amp; individual", "Personalized coaching for your child or a group of friends. We coordinate the coach, enrollment, payments, and location.", "basket6161", "Coach working with a small group of basketball players", "/private-group-training"),
         ("Camps", "Summer · Holidays · School breaks", "Stay active, make friends, and enjoy more time playing sports during school breaks. Ask us about upcoming camps.", "basket6941", "Camp athletes and coaches together", "/contact.html?interest=Camps"),
     ]
-    return "".join(f'''<article class="offering-card reveal"><div class="offering-card__photo">{img(photo, alt, sizes="(max-width: 700px) 100vw, 50vw")}</div><div class="offering-card__copy"><h3>{title}</h3><p class="offering-card__label">{label}</p><p>{description}</p><a class="btn" href="{url}">Explore<span class="sr-only"> {title}</span></a></div></article>''' for title, label, description, photo, alt, url in entries)
+    def offering_media(photo, alt, title):
+        if title == "Off-Campus Skill Training":
+            photos = [("i5196", "Basketball players with their SPS coach"), ("i1035", "SPS soccer players with their coach on the field"), ("sc7400", "Coach guiding young athletes through core strength training"), ("sc6438", "SPS athlete developing coordination over training obstacles")]
+            tiles = "".join('<div style="min-width:0;min-height:0;overflow:hidden">' + img(key, caption, sizes="(max-width:700px) 50vw, 25vw") + '</div>' for key, caption in photos)
+            return '<div class="offering-card__photo" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:4px;background:#fffdf8">' + tiles + '</div>'
+        return '<div class="offering-card__photo">' + img(photo, alt, sizes="(max-width:700px) 100vw, 50vw") + '</div>'
+    return "".join(f'''<article class="offering-card reveal">{offering_media(photo, alt, title)}<div class="offering-card__copy"><h3>{title}</h3><p class="offering-card__label">{label}</p><p>{description}</p><a class="btn" href="{url}">Explore<span class="sr-only"> {title}</span></a></div></article>''' for title, label, description, photo, alt, url in entries)
 
 
 def step_cards():
