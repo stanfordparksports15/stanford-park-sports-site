@@ -741,13 +741,7 @@ def about():
   </div>
 </section>
 
-<section class="section" style="padding-top:0" aria-label="Photos">
-  <div class="container photo-row" data-stagger="0.1">
-    <figure class="reveal">{img("i1038", "Students holding a Stanford Park Youth Sports banner on a school court", sizes="(max-width: 960px) 100vw, 40vw")}</figure>
-    <figure class="reveal">{img("i1033", "Young players lined up with basketballs in the gym", sizes="(max-width: 960px) 50vw, 30vw")}</figure>
-    <figure class="reveal">{img("i1026", "Coach taking a selfie with laughing students", sizes="(max-width: 960px) 50vw, 30vw")}</figure>
-  </div>
-</section>
+
 
 <section class="section" style="padding-top:0" aria-labelledby="mission-title">
   <div class="container">
