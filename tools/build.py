@@ -651,7 +651,7 @@ def home():
 
 <section class="section home-academy" aria-labelledby="next-level-title">
   <div class="container">
-    <div class="section-head"><span class="eyebrow">Beyond school enrichment</span><h2 id="next-level-title" class="display h-lg">Take your game<br><span class="outline">to the next level</span></h2><p class="lede">Love playing with SPS at school? Keep growing with focused basketball training or build the athletic foundation for every sport.</p></div>
+    <div class="section-head"><span class="eyebrow">Beyond school enrichment</span><h2 id="next-level-title" class="display h-lg">Take your game<br><span class="outline">to the next level</span></h2><p class="lede">Ready to take your game to the next level? Join our off-campus training with experienced coaches who help you build skills, strength, and confidence.</p></div>
     <div class="home-academy__grid">
       <article class="home-academy__card">
         {img("i5196", "Young basketball players training with Stanford Park Sports", sizes="(max-width: 960px) 100vw, 50vw")}
