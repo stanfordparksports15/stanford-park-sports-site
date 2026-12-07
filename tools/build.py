@@ -1181,7 +1181,7 @@ def athletic_performance():
     body = f'''<main id="main" class="ap-page">
 <section class="ap-hero" aria-labelledby="ap-title">
   <div class="container ap-hero__grid">
-    <div class="ap-hero__copy">
+    <div class="ap-hero__copy"><aside aria-label="Monthly athlete assessments" style="background:#971719;color:#fffdf8;border-radius:18px;padding:20px 24px;margin-bottom:28px;box-shadow:5px 5px 0 #97171918"><p style="font-size:clamp(1.15rem,2vw,1.5rem);font-weight:800;margin:0 0 7px;color:inherit">Monthly assessments. Real progress.</p><p style="font-size:.98rem;line-height:1.55;margin:0;color:inherit">Every child assessed monthly, with results and progress recorded over time.</p></aside>
       <span class="eyebrow">Stanford Park Sports · Academy</span>
       <h1 id="ap-title" class="display"><span>Strength &amp; Conditioning</span></h1>
       <p class="ap-subtitle" style="color:#000;font-weight:800">Speed • Strength • Balance • Confidence</p>
@@ -1195,7 +1195,7 @@ def athletic_performance():
     <style>.sc-collage{{align-self:center;width:100%;padding:10px}}.sc-collage__grid{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}.sc-collage figure{{margin:0;overflow:hidden;aspect-ratio:4/3;border:5px solid #fffdf8;border-radius:18px;box-shadow:0 8px 24px #34101020;transform:rotate(2deg)}}.sc-collage figure:first-child{{grid-column:1/-1;aspect-ratio:5/4;border-color:#971719;border-radius:60px 18px 18px 18px;transform:rotate(-2deg)}}.sc-collage figure:nth-child(4){{transform:rotate(-2deg)}}.sc-collage img{{width:100%;height:100%;object-fit:cover;display:block}}.sc-collage figure:first-child img{{object-position:50% 65%}}.sc-collage figure:nth-child(2) img{{object-position:50% 70%}}.sc-collage__caption{{font-weight:800;color:#971719;text-align:center;margin:20px 0 0}}@media(max-width:600px){{.sc-collage{{padding:8px}}.sc-collage__grid{{gap:9px}}.sc-collage figure{{border-width:3px}}}}</style>
   </div>
 </section>
-<section class="ap-assessment" aria-labelledby="assessment-title"><div class="container"><div style="border:2px solid #971719;border-radius:22px;padding:clamp(22px,3vw,34px);background:#fbf5ec;display:flex;flex-wrap:wrap;align-items:center;gap:16px 36px"><div style="flex:1 1 270px"><span class="eyebrow">Monthly assessments</span><h2 id="assessment-title" class="display" style="font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.15;margin:12px 0 0">See their progress.<br><span style="color:#971719">Every month.</span></h2></div><p style="flex:1 1 350px;margin:0;line-height:1.65">Every child receives a monthly assessment. We record their results and track progress over time, so families can see how their young athlete is developing.</p></div></div></section>
+
 
 <div class="ap-stripe" aria-hidden="true">Faster. Stronger. More confident.</div>
 
