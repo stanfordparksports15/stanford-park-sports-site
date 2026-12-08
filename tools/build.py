@@ -1169,7 +1169,7 @@ def athletic_performance():
     page = "academy/athletic-performance"
     highlights = ["Speed and acceleration training", "Agility and footwork development", "Strength and conditioning", "Running mechanics and endurance", "Balance, coordination, and injury-prevention fundamentals", "Athletic confidence and discipline"]
     highlight_html = "".join(f'<li><span class="ap-number">0{i + 1}</span><h3>{text}</h3>{icon("check")}</li>' for i, text in enumerate(highlights))
-    facts = [("Who can join", "Boys &amp; girls · K–8th grade"), ("Frequency", "Once per week"), ("Session", "90 minutes"), ("Duration", "Year-round"), ("Location", "The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025"), ("Schedule", "Saturdays · 3:00–4:30 PM"), ("Head Coach", "Coach Bryce")]
+    facts = [("Who can join", "Boys &amp; girls · K–8th grade"), ("Frequency", "Once per week"), ("Session", "90 minutes"), ("Duration", "Winter season · January 9–March 13, 2027"), ("Location", "The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025"), ("Schedule", "Saturdays · 3:00–4:30 PM"), ("Head Coach", "Coach Bryce")]
     fact_html = "".join(f'<div><dt>{label}</dt><dd>{value}</dd></div>' for label, value in facts)
     body = f'''<main id="main" class="ap-page">
 <section class="ap-hero" aria-labelledby="ap-title">
@@ -1180,7 +1180,7 @@ def athletic_performance():
       <span class="eyebrow">Stanford Park Sports · Academy</span>
       <h1 id="ap-title" class="display"><span>Strength &amp; Conditioning</span></h1>
       <p class="ap-subtitle" style="color:#000;font-weight:800">Speed • Strength • Balance • Confidence</p>
-      <div class="ap-hero__tags"><span>Boys &amp; girls · K–8th grade</span><span>90 minutes</span><span>Year-round</span><span>Great facilities</span></div>
+      <div class="ap-hero__tags"><span>Boys &amp; girls · K–8th grade</span><span>90 minutes</span><span>Winter · Jan 9–Mar 13, 2027</span><span>Great facilities</span></div>
       <p class="lede" style="color:#000;font-weight:800">Consistent training. Measurable progress.</p>
       <p>Build speed, strength, balance, and coordination with professional coaching tailored to your child’s age and ability. Athletes of all experience levels develop proper technique and confidence for every sport.</p>
       <p>Weekly training and monthly assessments help families see their child’s progress. Our K–8th grade program builds movement fundamentals that matter for life—from childhood through adulthood.</p>
@@ -1240,7 +1240,7 @@ def athletic_performance():
 
 
 <section class="section ap-registration" id="registration" aria-labelledby="ap-registration-title">
-  <div class="container"><span class="eyebrow">Your next step starts here</span><h2 id="ap-registration-title" class="display h-lg">Register<br><span>Now</span></h2><p>Ready to build strength, coordination, and confidence? Complete the registration form to join us.</p><p class="ap-registration__schedule">Saturdays · 3:00–4:30 PM<br>The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025</p><a class="btn" href="https://form.fillout.com/t/5ZEUNPH6Caus">Register now {ARROW}</a></div>
+  <div class="container"><span class="eyebrow">Your next step starts here</span><h2 id="ap-registration-title" class="display h-lg">Register<br><span>Now</span></h2><p>Ready to build strength, coordination, and confidence? Complete the registration form to join us.</p><p class="ap-registration__schedule">Winter season · January 9–March 13, 2027<br>Saturdays · 3:00–4:30 PM<br>The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025</p><a class="btn" href="https://form.fillout.com/t/5ZEUNPH6Caus">Register now {ARROW}</a></div>
 </section>
 <section class="section" aria-labelledby="ap-foundation">
   <div class="container ap-intro">
@@ -1261,7 +1261,7 @@ def athletic_performance():
   </div>
 </section>
 </main>'''
-    write("academy/athletic-performance/index.html", head("Strength &amp; Conditioning | Stanford Park Sports", "Speed, strength, agility and conditioning for boys and girls in K–8th grade. A year-round youth development program with 90-minute sessions led by Coach Bryce at The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025.", page) + header(page) + body + footer())
+    write("academy/athletic-performance/index.html", head("Strength &amp; Conditioning | Stanford Park Sports", "Speed, strength, agility and conditioning for boys and girls in K–8th grade. Winter season January 9–March 13, 2027, with 90-minute Saturday sessions led by Coach Bryce at The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025.", page) + header(page) + body + footer())
 
 
 def academy_basketball():
