@@ -1169,7 +1169,7 @@ def athletic_performance():
     page = "academy/athletic-performance"
     highlights = ["Speed and acceleration training", "Agility and footwork development", "Strength and conditioning", "Running mechanics and endurance", "Balance, coordination, and injury-prevention fundamentals", "Athletic confidence and discipline"]
     highlight_html = "".join(f'<li><span class="ap-number">0{i + 1}</span><h3>{text}</h3>{icon("check")}</li>' for i, text in enumerate(highlights))
-    facts = [("Who can join", "Boys &amp; girls · K–8th grade"), ("Session", "90 minutes"), ("Duration", "Winter season · January 9–March 13, 2027"), ("Location", "The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025"), ("Schedule", "Saturdays · 3:00–4:30 PM"), ("Head Coach", "Coach Bryce")]
+    facts = [("Who can join", "Boys &amp; girls · K–8th grade"), ("Session", "90 minutes"), ("Duration", "Winter season · January 9–March 13, 2027"), ("Location", "The Riekes Center · 3455 Edison Way, Menlo Park, CA 94025"), ("Schedule", "Saturdays · 3:00–4:30 PM"), ("Head Coach", "Coach Bryce"), ("Price", "$700.00")]
     fact_html = "".join(f'<div><dt>{label}</dt><dd>{value}</dd></div>' for label, value in facts)
     body = f'''<main id="main" class="ap-page">
 <section class="ap-hero" aria-labelledby="ap-title">
