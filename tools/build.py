@@ -1180,12 +1180,12 @@ def athletic_performance():
       <span class="eyebrow">Stanford Park Sports · Academy</span>
       <h1 id="ap-title" class="display"><span>Strength &amp; Conditioning</span></h1>
       <p class="ap-subtitle" style="color:#000;font-weight:800">Speed • Strength • Balance • Confidence</p>
+      <div class="ap-hero__tags"><span>Boys &amp; girls · K–8th grade</span><span>90 minutes</span><span>Year-round</span></div>
       <p class="lede" style="color:#000;font-weight:800">Move better. Feel stronger. Have fun.</p>
       <p>This is where kids learn to sprint with good technique, coordinate their movements, and feel more in control of their bodies. They will develop balance, strength, core control, and mobility—building confidence for every sport and everyday play.</p>
       <p>Our coaches guide each child with encouragement and age-appropriate challenges, helping beginners and experienced athletes grow at their own pace.</p>
       <p>These movement fundamentals matter at every age—from childhood through high school and adulthood. Balance, strength, coordination, and mobility build a foundation for lifelong movement. In this K–8th grade program, we adapt each exercise to your child’s age and ability.</p>
       <a class="btn" href="https://form.fillout.com/t/5ZEUNPH6Caus">Register now {ARROW}</a>
-      <div class="ap-hero__tags"><span>Boys &amp; girls · K–8th grade</span><span>90 minutes</span><span>Year-round</span></div>
     </div>
     <div class="sc-collage"><aside class="assessment-sign" aria-label="Monthly athlete assessments" style="background:#971719;color:#fffdf8;border:2px solid #fffdf8;border-radius:16px;padding:24px 28px;margin-bottom:28px;box-shadow:0 0 0 2px #971719,6px 7px 0 #eadfd3,0 14px 30px #34101018"><p style="font-size:clamp(1.15rem,2vw,1.5rem);font-weight:800;margin:0 0 7px;color:inherit">Monthly assessments. Real progress.</p><p style="font-size:.98rem;line-height:1.55;margin:0;color:inherit">Every child assessed monthly, with results and progress recorded over time.</p></aside><div class="sc-collage__grid"><figure>{img("sc7384", "Young athletes smiling together during training", eager=True)}</figure><figure>{img("sc7400", "Coach and young athletes practicing core strength together")}</figure><figure>{img("performance-main-7231", "Coach Bryce demonstrating a lunge to young athletes in the gym")}</figure><figure>{img("sc6438", "Young athlete practicing coordination over training obstacles")}</figure><figure>{img("basket6161", "Coach demonstrating movement technique to young athletes")}</figure></div><p class="sc-collage__caption">Stronger with every move.</p></div>
     <script>
