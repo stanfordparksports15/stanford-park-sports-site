@@ -1215,7 +1215,7 @@ def athletic_performance():
 </section>
 
 
-<div class="ap-stripe" aria-hidden="true">Faster. Stronger. More confident.</div>
+<div class="ap-stripe" aria-hidden="true" style="font-style:italic;font-weight:900">Faster. Stronger. More confident.</div>
 
 <section class="section" aria-labelledby="ap-details-title">
   <div class="container ap-details"><div><span class="eyebrow">The program at a glance</span><h2 id="ap-details-title" class="display h-lg">Show up.<br><span class="outline">Build better.</span></h2><p class="lede">One focused session each week, designed for growing athletes.</p><p class="ap-details__description">Each session includes structured sprint mechanics, footwork drills, balance and coordination training, core stability exercises, and age-appropriate strength and mobility work. Coaches emphasize proper technique and progressive development to help each athlete build a strong foundation and improve overall athletic performance.</p><a class="btn" style="margin-top:24px" href="https://form.fillout.com/t/5ZEUNPH6Caus">Register now {ARROW}</a></div><dl class="ap-facts">{fact_html}</dl></div>
