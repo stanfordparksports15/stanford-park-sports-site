@@ -276,6 +276,7 @@ def footer():
         <h4>Explore</h4>
         <ul class="footer-links">
           <li><a href="about.html">About us</a></li>
+          <li><a href="/about.html#grow-with-sps">Grow With SPS</a></li>
           <li><a href="programs.html">Current programs</a></li>
           <li><a href="/sps-academy.html">SPS Academy</a></li>
           <li><a href="schools.html">For schools</a></li>
@@ -781,6 +782,10 @@ def about():
       </div>
     </div>
   </div>
+</section>
+
+<section class="section" id="grow-with-sps" aria-labelledby="grow-sps-title" style="background:#f5ebdf;scroll-margin-top:100px">
+  <div class="container" style="max-width:1050px"><span class="eyebrow">Grow With SPS</span><h2 id="grow-sps-title" class="display h-lg" style="margin:20px 0 28px">Bring SPS to<br><span style="color:#971719">your community.</span></h2><p class="lede">More communities. More opportunities to play.</p><p style="margin-top:20px">Our vision is to help more children access professional coaching, build confidence, and develop a lifelong love of sports. We’re working toward expanding our school programs and SPS Academy training throughout the Peninsula, San Francisco, San Jose, and beyond.</p><p style="margin-top:20px">We’re interested in connecting with potential partners who share our commitment to quality coaching and youth development, including those interested in future franchise opportunities.</p><p style="margin-top:20px;font-weight:800">Interested in growing with us? Contact us to discuss our vision and potential opportunities.</p><a class="btn" href="/contact.html?interest=Growth%20and%20future%20franchise%20opportunities" style="margin-top:28px">Explore Partnership Opportunities {ARROW}</a></div>
 </section>
 
 </main>
