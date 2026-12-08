@@ -1180,7 +1180,7 @@ def athletic_performance():
       <span class="eyebrow">Stanford Park Sports · Academy</span>
       <h1 id="ap-title" class="display"><span>Strength &amp; Conditioning</span></h1>
       <p class="ap-subtitle" style="color:#000;font-weight:800">Speed • Strength • Balance • Confidence</p>
-      <div class="ap-hero__tags"><span>Boys &amp; girls · K–8th grade</span><span>90 minutes</span><span>Year-round</span></div>
+      <div class="ap-hero__tags"><span>Boys &amp; girls · K–8th grade</span><span>90 minutes</span><span>Year-round</span><span>Great facilities</span></div>
       <p class="lede" style="color:#000;font-weight:800">Move better. Feel stronger. Have fun.</p>
       <p>Build speed, strength, balance, and coordination with professional coaching tailored to your child’s age and ability. Athletes of all experience levels develop proper technique and confidence for every sport.</p>
       <p>These fundamentals matter for life—from childhood through adulthood. Our K–8th grade program builds a strong foundation, one session at a time.</p>
