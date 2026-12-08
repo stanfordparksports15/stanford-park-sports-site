@@ -1103,7 +1103,7 @@ def get_involved():
 def contact():
     body = f'''<main id="main">
 {page_hero("Contact", [("Let’s", False), ("talk", True)],
-            "Want to start a sports program at your school, join our off-campus training, or learn more about our foundation? For these questions—or anything else related to Stanford Park Sports—please ask. We’d love to hear from you.",
+            "Find the right program, bring SPS to your school, or help us grow into a new community. Connect with our team about training, partnerships, and future franchise opportunities.",
             "giving-banner", "Stanford Park Sports athletes and coaches together with their banner on an outdoor court", mphoto="giving-banner", msmall=True)}
 
 <section class="section" style="padding-top:clamp(24px,4vw,48px)" aria-labelledby="form-title">
@@ -1118,25 +1118,28 @@ def contact():
           <p style="color:var(--muted);margin-top:8px">We usually reply within one business day.</p>
         </div>
         <fieldset class="field">
-          <legend>I am a…</legend>
+          <legend>Tell us who you are</legend>
           <div class="seg">
             <label><input type="radio" name="role" value="School" checked><span>School</span></label>
             <label><input type="radio" name="role" value="Parent"><span>Parent</span></label>
             <label><input type="radio" name="role" value="Coach applicant"><span>Coach</span></label>
             <label><input type="radio" name="role" value="Volunteer"><span>Volunteer</span></label>
             <label><input type="radio" name="role" value="Partner organization"><span>Partner</span></label>
+            <label><input type="radio" name="role" value="Franchise partner"><span>Franchise partner</span></label>
             <label><input type="radio" name="role" value="Other"><span>Other</span></label>
           </div>
         </fieldset>
+        <div class="field"><label for="f-interest">What would you like to discuss?</label><select id="f-interest" name="interest"><option value="">Choose a topic</option><option>School programs</option><option>SPS Academy training</option><option>Private training and camps</option><option>Coaching and volunteering</option><option>Foundation and donations</option><option>Partnerships</option><option>Franchising and expansion</option><option>Other</option></select></div>
         <div class="form-row">
           <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="error" id="e-name">Please enter your name.</span></div>
           <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><span class="error" id="e-email">Please enter a valid email.</span></div>
         </div>
         <div class="form-row">
           <div class="field"><label for="f-phone">Phone <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
-          <div class="field"><label for="f-school">School <span class="opt">(optional)</span></label><input id="f-school" name="school" autocomplete="organization"></div>
+          <div class="field"><label for="f-school">School or organization <span class="opt">(optional)</span></label><input id="f-school" name="school" autocomplete="organization"></div>
         </div>
-        <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required aria-describedby="e-msg"></textarea><span class="error" id="e-msg">Please add a short message.</span></div>
+        <div class="field"><label for="f-area">City or area of interest <span class="opt">(optional)</span></label><input id="f-area" name="area" placeholder="e.g. Peninsula, San Francisco, San Jose"></div>
+        <div class="field"><label for="f-msg">How can we help?</label><textarea id="f-msg" name="message" placeholder="Share your goals, questions, and any relevant program or partnership details." required aria-describedby="e-msg"></textarea><span class="error" id="e-msg">Please add a short message.</span></div>
         <button class="btn" type="submit" style="justify-self:start"><span>Send message</span>{icon("send")}</button>
       </form>
       <div class="form-success" tabindex="-1" role="status">
@@ -1148,15 +1151,17 @@ def contact():
     <div class="info-cards" data-stagger="0.1">
       <a class="info-card reveal" href="mailto:{EMAIL}"><span class="ic">{icon("mail")}</span><span><small>Email</small><strong>{EMAIL}</strong></span></a>
       <a class="info-card reveal" href="tel:{PHONE_TEL}"><span class="ic">{icon("phone")}</span><span><small>Phone</small><strong>{PHONE_DISPLAY}</strong></span></a>
+      <div class="form-card" style="background:#971719;color:#fffdf8;padding:28px"><span class="eyebrow" style="color:inherit">Grow With SPS</span><h3 style="font-size:1.6rem;margin:16px 0;font-weight:800">Bring SPS to your community.</h3><p>Share our passion for youth sports? Let’s discuss partnerships and future franchise opportunities.</p><p style="margin-top:16px">Tell us where you’d like to grow, your background, and what interests you about SPS.</p><a class="btn" style="background:#fffdf8;color:#971719;margin-top:24px" href="/contact.html?interest=Franchising#form-title">Discuss franchising {ARROW}</a></div>
     </div>
   </div>
 </section>
+<script>(()=>{{const params=new URLSearchParams(location.search);const interest=params.get('interest')||'';if(/franchis|growth/i.test(interest)){{document.getElementById('f-interest').value='Franchising and expansion';document.querySelector('input[name="role"][value="Franchise partner"]').checked=true;}}else if(/San Francisco|San Jose/i.test(interest)){{document.getElementById('f-area').value=interest;document.getElementById('f-interest').value='SPS Academy training';}}}})();</script>
 
 {donate_band()}
 </main>
 '''
     write("contact.html", head("Contact | Stanford Park Youth Sports",
-                               "Contact Stanford Park Sports about programs, school partnerships or coaching. info@stanfordparksports.com · (650) 785-9029.",
+                               "Contact Stanford Park Sports about training, school programs, partnerships, and future franchise opportunities. info@stanfordparksports.com · (650) 785-9029.",
                                "contact.html") + header("contact.html") + body + footer())
 
 
