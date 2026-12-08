@@ -542,7 +542,7 @@ def home():
       <div class="btn-row hero-program-links fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
         <a class="btn btn--ghost" href="programs.html">On-Campus Programs {ARROW}</a>
-        <a class="btn btn--ghost" href="/sps-academy.html">Off-Campus Programs {ARROW}</a>
+        <a class="btn btn--ghost" href="OFF_CAMPUS_HOME_LINK">Off-Campus Programs {ARROW}</a>
       </div>
     </div>
 
@@ -686,6 +686,7 @@ def home():
     for destination in ("/sps-academy.html", "/sps-academy", "/academy/basketball", "/academy/athletic-performance"):
         body = body.replace(f'href="{destination}"', 'aria-disabled="true" style="opacity:.5;cursor:default"')
     body = body.replace("ACADEMY_EXPLORE_LINK", "/sps-academy.html")
+    body = body.replace("OFF_CAMPUS_HOME_LINK", "/sps-academy.html")
     write("index.html", head("Stanford Park Youth Sports | Sports Programs for Bay Area Schools",
                              "Professional after-school, recess, before-school and camp sports programs for Bay Area schools. Trusted by 50+ schools with 1,000+ students every week.",
                              "index.html") + header("index.html") + body + footer())
