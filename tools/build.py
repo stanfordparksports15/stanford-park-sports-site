@@ -690,7 +690,7 @@ def home():
 </section>
 </main>
 '''
-    for destination in ("/sps-academy.html", "/sps-academy", "/academy/basketball", "/academy/athletic-performance"):
+    for destination in ("/academy/basketball", "/academy/athletic-performance"):
         body = body.replace(f'href="{destination}"', 'aria-disabled="true" style="opacity:.5;cursor:default"')
     body = body.replace("ACADEMY_EXPLORE_LINK", "/sps-academy.html")
     body = body.replace("OFF_CAMPUS_HOME_LINK", "/sps-academy.html")
