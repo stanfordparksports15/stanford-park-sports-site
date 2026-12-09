@@ -843,7 +843,7 @@ def programs():
         <span class="eyebrow">Programs</span>
         <h1 id="programs-title" class="display h-lg">On-Campus <span class="outline">Programs</span></h1>
       </div>
-      <div><p class="lede">Find your child’s school, pick a sport and tap Register to save your spot.</p><a class="btn" style="margin-top:22px" href="contact.html">Add Your School</a></div>
+      <div style="border:2px solid #971719;border-radius:20px;padding:clamp(20px,3vw,32px);background:#fffdf8"><p class="lede">Find your child’s school, pick a sport and tap Register to save your spot.</p><a class="btn" style="margin-top:22px" href="contact.html">Add Your School</a></div>
     </div>
     <div style="display:grid;gap:10px;max-width:360px;margin-bottom:28px"><label for="campus-area" style="font-weight:800">Choose your location</label><select id="campus-area" style="padding:14px 16px;border:2px solid #971719;border-radius:12px;background:#fffdf8;color:#211616;font:inherit;font-weight:700"><option>Bay Area</option><option>Sacramento</option><option>Los Angeles</option><option>San Diego</option><option>Santa Cruz</option><option>Santa Barbara</option></select></div>
     <div id="campus-bay-area">
