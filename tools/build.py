@@ -694,8 +694,8 @@ def home():
         body = body.replace(f'href="{destination}"', 'aria-disabled="true" style="opacity:.5;cursor:default"')
     body = body.replace("ACADEMY_EXPLORE_LINK", "/sps-academy.html")
     body = body.replace("OFF_CAMPUS_HOME_LINK", "/sps-academy.html")
-    write("index.html", head("Stanford Park Youth Sports | California Youth Sports Programs",
-                             "California youth sports, rooted in the Bay Area. Explore current school programs and SPS Academy training, plus upcoming California locations.",
+    write("index.html", head("Stanford Park Youth Sports | Sports Programs for California",
+                             "California’s premier sports enrichment program. Basketball, soccer, volleyball, tennis, flag football, cheerleading, and run club. Founded in the Bay Area and growing across California.",
                              "index.html") + header("index.html") + body + footer())
 
 
