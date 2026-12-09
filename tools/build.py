@@ -269,7 +269,7 @@ def footer():
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="logo-chip" href="index.html" aria-label="Stanford Park Youth Sports home"><img src="assets/img/logo.png" alt="Stanford Park Youth Sports" width="640" height="184" loading="lazy"></a>
-        <p>After-school, PE, recess, before-school and camp sports programs for Bay Area schools since 2021.</p>
+        <p>Founded in the Bay Area in 2021. Expanding school sports programs and youth training across California.</p>
         <p class="footer-np">{icon("shield")} <span>Stanford Park Sports Foundation is a registered 501(c)(3) nonprofit. EIN {EIN}. Donations are tax-deductible.</span></p>
       </div>
       <div>
@@ -535,11 +535,11 @@ def home():
       <span class="np-badge fade-up">{icon("shield")} Registered 501(c)(3) nonprofit</span>
       <span class="eyebrow fade-up">Sports enrichment programs · California · Since 2021</span>
       <h1 id="hero-title" class="display hero__title hero__title--premier">
-        <span class="line"><span>The Bay Area’s premier</span></span>
-        <span class="line"><span><em>Youth sports programs.</em></span></span>
+        <span class="line"><span>Building California’s</span></span>
+        <span class="line"><span><em>Next generation through sports.</em></span></span>
       </h1>
-      <p class="hero__subtitle fade-up d1">On and off your campus.</p>
-      <p class="lede fade-up d1">Professional school sports programs and private group training for Bay Area families. Our experienced coaches bring high-quality instruction, skill development, and character-building to a wide range of sports.</p>
+      <p class="hero__subtitle fade-up d1">Founded in the Bay Area. Growing across California.</p>
+      <p class="lede fade-up d1">Professional coaching, school sports programs, and private training that build skills, confidence, and character. Explore our current Bay Area programs and upcoming California locations.</p>
       <div class="btn-row hero-program-links fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
         <a class="btn btn--ghost" href="programs.html">On-Campus Programs {ARROW}</a>
@@ -566,6 +566,11 @@ def home():
   </div>
 </section>
 
+
+<section class="section" id="california-locations" aria-labelledby="california-title" style="background:#f5ebdf"><div class="container"><span class="eyebrow">Rooted in the Bay Area · Growing across California</span><h2 id="california-title" class="display h-lg" style="margin:20px 0">Find SPS<br><span style="color:#971719">near you.</span></h2><p class="lede">Explore our current programs and the communities we’re planning to serve next.</p><div class="california-locations-layout" style="display:grid;grid-template-columns:minmax(240px,.8fr) minmax(0,1.4fr);gap:48px;align-items:center;margin-top:36px">
+<div style="max-width:420px;width:100%;margin:auto"><svg viewBox="0 0 420 540" role="img" aria-labelledby="cal-map-title cal-map-desc"><title id="cal-map-title">Current and planned SPS regions in California</title><desc id="cal-map-desc">Bay Area programs are available. Sacramento, Santa Cruz, Santa Barbara, Los Angeles, and San Diego are coming soon. Markers show approximate regions.</desc><path d="M80 20H226L218 176 330 340 355 367 350 408 380 456 365 495 283 504 260 467 210 453 180 410 158 387 150 350 125 320 110 282 99 250 86 226 80 190 59 170 60 135 48 110 55 76Z" fill="#fffdf8" stroke="#971719" stroke-width="3" stroke-linejoin="round"/><g fill="#971719" font-family="Arial,sans-serif" font-size="13" font-weight="700"><circle cx="95" cy="209" r="8"/><text x="110" y="213">Bay Area</text><circle cx="153" cy="159" r="7" fill="#fffdf8" stroke="#971719" stroke-width="3"/><text x="169" y="163">Sacramento</text><circle cx="112" cy="253" r="7" fill="#fffdf8" stroke="#971719" stroke-width="3"/><text x="128" y="257">Santa Cruz</text><circle cx="200" cy="391" r="7" fill="#fffdf8" stroke="#971719" stroke-width="3"/><text x="24" y="395">Santa Barbara</text><path d="M126 391h62" stroke="#971719"/><circle cx="269" cy="410" r="7" fill="#fffdf8" stroke="#971719" stroke-width="3"/><text x="285" y="414">Los Angeles</text><circle cx="327" cy="479" r="7" fill="#fffdf8" stroke="#971719" stroke-width="3"/><text x="242" y="523">San Diego</text></g></svg><p style="font-size:.85rem;color:#665858;text-align:center">● Programs available &nbsp; ○ Coming soon<br>Approximate region locations</p></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px"><a href="/programs.html?location=Bay%20Area" style="display:block;border:1px solid #dcc9b2;background:#fffdf8;border-radius:18px;padding:24px;color:#211616;text-decoration:none"><h3 style="font-size:1.3rem;font-weight:800">Bay Area</h3><p style="margin-top:10px;color:#971719;font-weight:700">Programs Available</p><p style="margin-top:12px">View school programs →</p></a><a href="/programs.html?location=Sacramento" style="display:block;border:1px solid #dcc9b2;background:#fffdf8;border-radius:18px;padding:24px;color:#211616;text-decoration:none"><h3 style="font-size:1.3rem;font-weight:800">Sacramento</h3><p style="margin-top:10px;color:#971719;font-weight:700">Coming Soon</p><p style="margin-top:12px">Explore this location →</p></a><a href="/programs.html?location=Los%20Angeles" style="display:block;border:1px solid #dcc9b2;background:#fffdf8;border-radius:18px;padding:24px;color:#211616;text-decoration:none"><h3 style="font-size:1.3rem;font-weight:800">Los Angeles</h3><p style="margin-top:10px;color:#971719;font-weight:700">Coming Soon</p><p style="margin-top:12px">Explore this location →</p></a><a href="/programs.html?location=San%20Diego" style="display:block;border:1px solid #dcc9b2;background:#fffdf8;border-radius:18px;padding:24px;color:#211616;text-decoration:none"><h3 style="font-size:1.3rem;font-weight:800">San Diego</h3><p style="margin-top:10px;color:#971719;font-weight:700">Coming Soon</p><p style="margin-top:12px">Explore this location →</p></a><a href="/programs.html?location=Santa%20Cruz" style="display:block;border:1px solid #dcc9b2;background:#fffdf8;border-radius:18px;padding:24px;color:#211616;text-decoration:none"><h3 style="font-size:1.3rem;font-weight:800">Santa Cruz</h3><p style="margin-top:10px;color:#971719;font-weight:700">Coming Soon</p><p style="margin-top:12px">Explore this location →</p></a><a href="/programs.html?location=Santa%20Barbara" style="display:block;border:1px solid #dcc9b2;background:#fffdf8;border-radius:18px;padding:24px;color:#211616;text-decoration:none"><h3 style="font-size:1.3rem;font-weight:800">Santa Barbara</h3><p style="margin-top:10px;color:#971719;font-weight:700">Coming Soon</p><p style="margin-top:12px">Explore this location →</p></a></div></div>
+<div style="margin-top:48px;padding:clamp(24px,4vw,44px);background:#971719;color:#fffdf8;border-radius:24px"><span class="eyebrow" style="color:inherit">Grow With SPS</span><h3 style="font-size:clamp(1.6rem,3vw,2.5rem);font-weight:800;margin:16px 0">Bring SPS to your community.</h3><p>Share our vision for youth sports across California. Connect with us about school partnerships, regional growth, and future franchise opportunities.</p><a class="btn btn--cream" href="/about.html#grow-with-sps" style="margin-top:24px">Explore partnership opportunities {ARROW}</a></div></div></section><style>@media(max-width:760px){{.california-locations-layout{{grid-template-columns:1fr!important;gap:24px!important}}}}</style>
 {sports_band()}
 
 {schools_marquee(top=True)}
@@ -669,7 +674,7 @@ def home():
     <a class="cta-card reveal" href="contact.html">
       {img("i5196", "", sizes="(max-width: 960px) 100vw, 50vw")}
       <span class="who">For schools</span>
-      <h3>Bring SPS to your campus</h3>
+      <h3>Bring SPS to your school</h3>
       <p>Tell us about your school and we’ll put together a program that fits your schedule and students.</p>
       <span class="btn btn--cream" style="align-self:flex-start">Partner with us {ARROW}</span>
     </a>
@@ -688,8 +693,8 @@ def home():
         body = body.replace(f'href="{destination}"', 'aria-disabled="true" style="opacity:.5;cursor:default"')
     body = body.replace("ACADEMY_EXPLORE_LINK", "/sps-academy.html")
     body = body.replace("OFF_CAMPUS_HOME_LINK", "/sps-academy.html")
-    write("index.html", head("Stanford Park Youth Sports | Sports Programs for Bay Area Schools",
-                             "Professional after-school, recess, before-school and camp sports programs for Bay Area schools. Trusted by 50+ schools with 1,000+ students every week.",
+    write("index.html", head("Stanford Park Youth Sports | California Youth Sports Programs",
+                             "California youth sports, rooted in the Bay Area. Explore current school programs and SPS Academy training, plus upcoming California locations.",
                              "index.html") + header("index.html") + body + footer())
 
 
@@ -698,7 +703,7 @@ def about():
     offers = offering_cards()
     body = f'''<main id="main">
 {page_hero("About us", [("Our", False), ("story", True)],
-            "Since 2021, Stanford Park Sports has brought professional coaching to children across the Bay Area through on-campus enrichment programs, off-campus training, private group training, and camps.",
+            "Founded in the Bay Area in 2021, Stanford Park Sports is growing across California through school enrichment programs, SPS Academy training, private coaching, and camps.",
             "founder7314", "Petr Ropek, founder of Stanford Park Sports, with young athletes on a field",
             f'<a class="btn" href="contact.html">Partner with us {ARROW}</a><a class="btn btn--ghost" href="programs.html">Current programs</a>', caption="Petr Ropek · Founder, Stanford Park Sports")}
 
@@ -748,7 +753,7 @@ def about():
       <ul class="values">
         <li>Hard work</li><li>Accountability</li><li>Teamwork</li><li>Self-belief</li>
       </ul>
-      <p class="mission__vision"><strong>Our vision:</strong> every child in the Bay Area and beyond has the opportunity to grow, compete and succeed through the power of sports.</p>
+      <p class="mission__vision"><strong>Our vision:</strong> every child in California and beyond has the opportunity to grow, compete and succeed through the power of sports.</p>
     </div>
   </div>
 </section>
@@ -791,7 +796,7 @@ def about():
 </main>
 '''
     write("about.html", head("About Us | Stanford Park Youth Sports",
-                             "Since 2021, Stanford Park Sports has provided after-school, recess, before-school and camp sports programs for elementary and middle school students across the Bay Area.",
+                             "Founded in the Bay Area, Stanford Park Sports is expanding youth sports opportunities across California through school programs, training, and community partnerships.",
                              "about.html") + header("about.html") + body + footer())
 
 
@@ -860,7 +865,7 @@ def programs():
     <p class="programs-note reveal">{icon("info")}<span><strong>Please note:</strong> Not every school program is listed here, as many schools manage their own registrations through their internal systems. For the most accurate and up to date information, please check with your school’s administration or <a href="contact.html">contact us</a>.</span></p>
     <div class="programs-grid" data-stagger="0.05">{cards}</div>
     </div><div id="campus-coming-soon" hidden style="background:#fffdf8;border:1px solid #eadbc7;border-radius:24px;padding:40px 28px;text-align:center" role="status"><h2 id="campus-location-title" style="font-size:1.8rem;color:#971719;font-weight:800"></h2><p style="font-weight:800;margin:16px 0">Coming Soon</p><p>Interested in bringing SPS to your school? Connect with us about programs in your area.</p><a id="campus-area-contact" class="btn" href="contact.html" style="margin-top:24px">Bring SPS to your school {ARROW}</a></div>
-    <style>#campus-bay-area[hidden],#campus-coming-soon[hidden]{{display:none}}</style><script>(()=>{{const select=document.getElementById('campus-area');select.addEventListener('change',()=>{{const bay=select.value==='Bay Area';document.getElementById('campus-bay-area').hidden=!bay;document.getElementById('campus-coming-soon').hidden=bay;document.getElementById('campus-location-title').textContent=select.value;document.getElementById('campus-area-contact').href='/contact.html?role=School&interest='+encodeURIComponent(select.value);}});}})();</script>
+    <style>#campus-bay-area[hidden],#campus-coming-soon[hidden]{{display:none}}</style><script>(()=>{{const select=document.getElementById('campus-area');select.addEventListener('change',()=>{{const bay=select.value==='Bay Area';document.getElementById('campus-bay-area').hidden=!bay;document.getElementById('campus-coming-soon').hidden=bay;document.getElementById('campus-location-title').textContent=select.value;document.getElementById('campus-area-contact').href='/contact.html?role=School&interest='+encodeURIComponent(select.value);}});const initial=new URLSearchParams(location.search).get('location');if(Array.from(select.options).some(o=>o.value===initial)){{select.value=initial;select.dispatchEvent(new Event('change'));}}}})();</script>
   </div>
 </section>
 
@@ -870,7 +875,7 @@ def programs():
 </main>
 '''
     write("programs.html", head("On-Campus Programs | Stanford Park Youth Sports",
-                                "Find your school's Stanford Park Sports program: soccer, basketball and run club schedules, pricing and online registration.",
+                                "Find California school sports programs. View current Bay Area schedules, registration, and upcoming SPS locations.",
                                 "programs.html") + header("programs.html") + body + footer())
 
 
@@ -881,8 +886,8 @@ def schools():
     trust = "".join(f'<li class="trust__item reveal"><div><h3>{t}</h3><p>{d}</p></div></li>' for t, d in SAFETY)
     faq = "".join(f'<details class="reveal"><summary>{q}<span class="plus">{icon("plus", sw=2.5)}</span></summary><div class="answer"><p>{a}</p></div></details>' for q, a in FAQ)
     body = f'''<main id="main">
-{page_hero("Schools", [("For", False), ("schools", True)],
-            "We partner with public and private schools across the Bay Area to bring high-quality sports programs directly to students, on and off campus.",
+{page_hero("Schools", [("Bring SPS to", False), ("your school.", True)],
+            "Bring SPS to your school. Our trained coaches deliver sports programs built around your students, schedule, and campus. Founded in the Bay Area, we’re connecting with schools across California.",
             "i1038", "Large group of students holding a Stanford Park Youth Sports banner on a school court",
             f'<a class="btn" href="contact.html">Request a program {ARROW}</a><a class="btn btn--ghost" href="programs.html">Current programs</a>')}
 
@@ -978,7 +983,7 @@ def schools():
 </main>
 '''
     write("schools.html", head("For Schools | Stanford Park Youth Sports",
-                               "Bring Stanford Park Sports to your campus. After-school, recess, before-school and camp sports programs for Bay Area schools, with trained, background-checked coaches.",
+                               "Bring SPS to your school. Explore California school partnerships for after-school, recess, before-school and camp sports programs with trained coaches.",
                                "schools.html") + header("schools.html") + body + footer())
 
 
