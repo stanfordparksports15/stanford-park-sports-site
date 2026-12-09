@@ -845,8 +845,12 @@ def programs():
       </div>
       <div><p class="lede">Find your child’s school, pick a sport and tap Register to save your spot.</p><a class="btn" style="margin-top:22px" href="contact.html">Add Your School</a></div>
     </div>
+    <div style="display:grid;gap:10px;max-width:360px;margin-bottom:28px"><label for="campus-area" style="font-weight:800">Choose your location</label><select id="campus-area" style="padding:14px 16px;border:2px solid #971719;border-radius:12px;background:#fffdf8;color:#211616;font:inherit;font-weight:700"><option>Bay Area</option><option>Sacramento</option><option>Los Angeles</option><option>San Diego</option><option>Santa Cruz</option><option>Santa Barbara</option></select></div>
+    <div id="campus-bay-area">
     <p class="programs-note reveal">{icon("info")}<span><strong>Please note:</strong> Not every school program is listed here, as many schools manage their own registrations through their internal systems. For the most accurate and up to date information, please check with your school’s administration or <a href="contact.html">contact us</a>.</span></p>
     <div class="programs-grid" data-stagger="0.05">{cards}</div>
+    </div><div id="campus-coming-soon" hidden style="background:#fffdf8;border:1px solid #eadbc7;border-radius:24px;padding:40px 28px;text-align:center" role="status"><h2 id="campus-location-title" style="font-size:1.8rem;color:#971719;font-weight:800"></h2><p style="font-weight:800;margin:16px 0">Coming Soon</p><p>Interested in bringing SPS to your school? Connect with us about programs in your area.</p><a id="campus-area-contact" class="btn" href="contact.html" style="margin-top:24px">Bring SPS to your school {ARROW}</a></div>
+    <style>#campus-bay-area[hidden],#campus-coming-soon[hidden]{{display:none}}</style><script>(()=>{{const select=document.getElementById('campus-area');select.addEventListener('change',()=>{{const bay=select.value==='Bay Area';document.getElementById('campus-bay-area').hidden=!bay;document.getElementById('campus-coming-soon').hidden=bay;document.getElementById('campus-location-title').textContent=select.value;document.getElementById('campus-area-contact').href='/contact.html?role=School&interest='+encodeURIComponent(select.value);}});}})();</script>
   </div>
 </section>
 
