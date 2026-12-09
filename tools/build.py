@@ -333,7 +333,7 @@ def page_hero(crumb, lines, lede, photo, alt, actions="", mphoto=None, note="", 
       {f'<p class="page-hero__note m-only">{note}</p>' if note else ""}
       {f'<div class="btn-row fade-up d3">{actions}</div>' if actions else ""}
     </div>
-    {'<div style="max-width:340px;width:100%;justify-self:center">' if caption else ""}<div class="page-hero__media"{' style="aspect-ratio:800/1384;border-radius:32px;animation:none"' if caption else ""}>{mpic(mphoto, photo, alt) if mphoto else img(photo, alt, eager=True, extra=' style="height:100%;display:block;object-fit:cover;object-position:50% 100%"' if caption else "")}</div>{f'<p style="margin:14px 0 0;font-weight:700;color:#971719">{caption}</p></div>' if caption else ""}
+    {'<div style="max-width:540px;width:100%;justify-self:center">' if caption else ""}<div class="page-hero__media"{' style="aspect-ratio:1828/1294;border-radius:32px;animation:none"' if caption else ""}>{mpic(mphoto, photo, alt) if mphoto else img(photo, alt, eager=True, extra=' style="height:100%;display:block;object-fit:cover;object-position:50% 100%"' if caption else "")}</div>{f'<p style="margin:14px 0 0;font-weight:700;color:#971719">{caption}</p></div>' if caption else ""}
   </div>
 </section>
 '''
@@ -705,7 +705,7 @@ def about():
     body = f'''<main id="main">
 {page_hero("About us", [("Our", False), ("story", True)],
             "Founded in the Bay Area in 2021, Stanford Park Sports is growing across California through school enrichment programs, SPS Academy training, private coaching, and camps.",
-            "founder7314", "Petr Ropek, founder of Stanford Park Sports, with young athletes on a field",
+            "founder-team-20261208", "Petr Ropek, founder of Stanford Park Sports, in the center with two SPS coaches",
             f'<a class="btn" href="contact.html">Partner with us {ARROW}</a><a class="btn btn--ghost" href="programs.html">Current programs</a>', caption="Petr Ropek · Founder, Stanford Park Sports")}
 
 {sports_band(True)}
