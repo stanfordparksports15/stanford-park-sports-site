@@ -137,7 +137,7 @@ STRIPE_LINKS = {
 }
 
 PROGRAMS = [  # (school, sport key, sport, day, dates, time, location, note, price, registration form URL or "")
-    ("Vale Verde Elementary", "soccer", "Soccer · Winter", "Mondays", "Jan 11 – Mar 22, 2027", "2:45 – 3:45 PM", "School grass field", "Grades K to 5 · No class 1/18, 2/15", "", ""),
+    ("Vale Verde Elementary", "soccer", "Soccer · Winter", "Mondays", "Jan 11 – Mar 22, 2027", "2:45 – 3:45 PM", "School grass field", "Grades K to 5 · No class 1/18, 2/15", "", "https://form.fillout.com/t/vpZ1jY8saPus"),
     ("Gabriela Mistral", "soccer", "Soccer · Winter", "Tuesdays", "Nov 10 to Jan 19", "2:40 to 3:40 PM", "Grass field", "Grades K to 5 · 8 classes · No class 11/24, 12/22, 12/29 · Outdoors only, canceled if it rains", "$320", "https://form.fillout.com/t/4THBhac9h8us"),
     ("Gabriela Mistral", "basketball", "Basketball · Winter", "Wednesdays", "Nov 18 to Jan 27", "2:40 to 3:40 PM", "Outdoor basketball courts", "Grades K to 5 · 8 classes · No class 11/25, 12/23, 12/30 · Outdoors only, canceled if it rains", "$320", "https://form.fillout.com/t/1GMmae2JECus"),
     ("North Star Academy", "football", "Flag Football · Winter", "Mondays", "Dec 7 – Feb 22", "3:15 – 4:15 PM", "Field", "Co-ed · Grades 3 to 5 · 7 classes: 12/7, 12/14, 1/11, 1/25, 2/1, 2/8, 2/22", "$320", NORTH_STAR_FLAG_PAY),
