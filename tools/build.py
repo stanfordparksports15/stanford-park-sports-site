@@ -539,7 +539,7 @@ def home():
         <span class="line"><span>California’s premier</span></span>
         <span class="line"><span><em>Youth sports programs.</em></span></span>
       </h1>
-      <p class="hero__subtitle fade-up d1">Trusted by 50+ schools. Coaching 1,000+ students every week.</p>
+      <p class="hero__subtitle fade-up d1">After-School · PE · Clinics · Camps · Private Training</p>
       <p class="lede fade-up d1">Professional coaching, school sports programs, and private training that build skills, confidence, and character. Find your program and explore our upcoming California locations.</p>
       <div class="btn-row hero-program-links fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
