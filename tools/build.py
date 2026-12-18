@@ -657,11 +657,12 @@ def home():
   </div>
 </section>
 
+<style>@media(max-width:960px){{.home-academy[aria-labelledby="next-level-title"] .container{{gap:24px!important}}.home-academy__brand{{max-width:220px!important}}}}</style>
 <section class="section home-academy" aria-labelledby="next-level-title">
   <div class="container" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:center;gap:48px"><div>
     <div class="section-head"><span class="eyebrow">Beyond school enrichment</span><h2 id="next-level-title" class="display h-lg">SPS Academy<br><span class="outline">Take your game to another level</span></h2><p class="lede">Join our off-campus training with experienced coaches who help you build skills, strength, and confidence.</p></div>
     <a class="btn" href="ACADEMY_EXPLORE_LINK">Explore SPS Academy {ARROW}</a>
-    </div><div style="width:100%;max-width:440px;justify-self:center;mix-blend-mode:multiply">{img("sps-academy-shield", "SPS Academy shield logo with sports and strength training icons", extra=' style="width:100%;height:auto;object-fit:contain"')}</div>
+    </div><div class="home-academy__brand" style="width:100%;max-width:440px;justify-self:center;mix-blend-mode:multiply">{img("sps-academy-shield", "SPS Academy shield logo with sports and strength training icons", extra=' style="width:100%;height:auto;object-fit:contain"')}</div>
   </div>
 </section>
 
