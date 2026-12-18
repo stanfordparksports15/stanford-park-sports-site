@@ -536,11 +536,10 @@ def home():
       <span class="np-badge fade-up">{icon("shield")} Registered 501(c)(3) nonprofit</span>
       <span class="eyebrow fade-up">Sports enrichment programs · California · Since 2021</span>
       <h1 id="hero-title" class="display hero__title hero__title--premier">
-        <span class="line"><span>Building character</span></span>
-        <span class="line"><span><em>in California’s next generation</em></span></span>
-        <span class="line"><span><em>through sports.</em></span></span>
+        <span class="line"><span>California’s premier</span></span>
+        <span class="line"><span><em>Youth sports programs.</em></span></span>
       </h1>
-      <p class="hero__subtitle fade-up d1">Youth sports. California communities. One team.</p>
+      <p class="hero__subtitle fade-up d1">Trusted by 50+ schools. Coaching 1,000+ students every week.</p>
       <p class="lede fade-up d1">Professional coaching, school sports programs, and private training that build skills, confidence, and character. Find your program and explore our upcoming California locations.</p>
       <div class="btn-row hero-program-links fade-up d2">
         <a class="btn" href="contact.html">Partner with us {ARROW}</a>
