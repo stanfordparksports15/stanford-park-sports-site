@@ -481,7 +481,7 @@ def schools_marquee(top=False):
         <span class="eyebrow">{"Our partner schools" if top else "Our partners"}</span>
         <h2 id="schools-title" class="display h-lg">Trusted by <span class="text-maroon">50+</span><br><span class="outline">California schools</span></h2>
       </div>
-      <p class="lede">Public and private schools across San Francisco, San Mateo, Santa Clara, and Alameda counties.</p>
+      <p class="lede">Trusted by public and private schools across the Bay Area, Orange County, Sacramento, and beyond.</p>
     </div>
   </div>
   <p class="sr-only">Partner schools include: {", ".join(SCHOOLS)}.</p>
