@@ -143,7 +143,7 @@ PROGRAMS = [  # (school, sport key, sport, day, dates, time, location, note, pri
     ("North Star Academy", "football", "Flag Football · Winter", "Mondays", "Dec 7 – Feb 22", "3:15 – 4:15 PM", "Field", "Co-ed · Grades 3 to 5 · 7 classes: 12/7, 12/14, 1/11, 1/25, 2/1, 2/8, 2/22", "$320", NORTH_STAR_FLAG_PAY),
     ("Brittan Acres", "cheer", "Cheerleading", "Fridays", "Nov 6 – Jan 29", "2:35 – 3:35 PM", "Multi-purpose room", "No class 11/27, 12/18, 12/24, 12/31", "", "https://form.fillout.com/t/v3YKqY7rZZus"),
     ("North Star Academy", "run", "Run Club / Track &amp; Field", "Tuesdays", "Dec 1 – Feb 23", "3:10 – 4:10 PM", "Field", "No class 12/22, 12/29, 2/16", "$399", "https://form.fillout.com/t/1BTtzcDc8Wus"),
-    ("Addison Elementary", "soccer", "Soccer", "Wednesdays", "Sep 9 – Dec 9", "1:30 – 2:30 PM", "Grass field", "No class 11/11", "$420", "reg-addison-soccer"),
+    ("Addison Elementary", "soccer", "Soccer", "Wednesdays", "January 13 – March 31, 2027", "1:30 – 2:30 PM", "Grass field", "", "", "https://form.fillout.com/t/dC7838s4BYus"),
     ("Lakeside", "soccer", "Soccer · Winter", "Mondays", "Jan 4 – Mar 15, 2027", "2:40 – 3:40 PM", "Grass field", "No class 1/18, 2/15", "$480", "https://form.fillout.com/t/wRmNAZVfuSus"),
     ("White Oaks", "basketball", "Basketball · Winter", "Thursdays", "Nov 12 – Jan 21", "2:40 – 3:40 PM", "Basketball court", "8 classes · No class 11/26, 12/24, 12/31", "$360", WHITE_OAKS_BASKETBALL_PAY),
     ("White Oaks", "soccer", "Soccer · Winter", "Mondays", "Nov 30 – Feb 22", "2:40 – 3:40 PM", "Grass field", "8 classes · No class 12/21, 12/28, 1/4, 1/18, 2/15", "$360", WHITE_OAKS_SOCCER_PAY),
